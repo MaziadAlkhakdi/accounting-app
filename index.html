@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f5132">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="محاسبة الشركة">
+<title>محاسبة الشركة</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="backBtn" class="icon-btn hidden" onclick="goBack()">→</button>
+  <h1 id="title">محاسبة الشركة</h1>
+</header>
+<main id="main"></main>
+<nav id="tabs">
+  <button data-tab="home" onclick="setTab('home')"><span>🏠</span>الرئيسية</button>
+  <button data-tab="lands" onclick="setTab('lands')"><span>🗺️</span>الأراضي</button>
+  <button data-tab="projects" onclick="setTab('projects')"><span>🏗️</span>البناء</button>
+  <button data-tab="partners" onclick="setTab('partners')"><span>🤝</span>الشركاء</button>
+  <button data-tab="expenses" onclick="setTab('expenses')"><span>🧾</span>المصاريف</button>
+  <button data-tab="more" onclick="setTab('more')"><span>☰</span>المزيد</button>
+</nav>
+<div id="modal" class="hidden"><div class="sheet" id="sheet"></div></div>
+<input type="file" id="fileXlsx" accept=".xlsx,.xls,.csv" class="hidden">
+<input type="file" id="fileJson" accept=".json,application/json" class="hidden">
+<script src="xlsx.full.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
