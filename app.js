@@ -83,7 +83,7 @@ const refLabel = ref => {
 
 /* ================= تعريف الجداول ================= */
 const CAT_COST = ['مواد بناء', 'عمالة', 'مقاول باطن', 'معدات', 'تصاريح ورسوم', 'تصميم وإشراف', 'أخرى'];
-const CAT_EXP = ['رواتب', 'محاسبة وضرائب', 'مزارع', 'إيجار', 'كهرباء وماء', 'مواصلات ووقود', 'تسويق', 'رسوم حكومية', 'صيانة', 'ضيافة', 'أخرى'];
+const CAT_EXP = ['رواتب', 'محاسبة وضرائب', 'مزارع', 'معدات وسيارات', 'إيجار', 'كهرباء وماء', 'مواصلات ووقود', 'تسويق', 'رسوم حكومية', 'صيانة', 'ضيافة', 'أخرى'];
 const PAY_METHODS = ['نقدي', 'تحويل بنكي', 'شيك', 'كي نت'];
 const CUST_KINDS = ['صاحب بيت', 'صاحب أرض', 'مشتري أرض', 'أخرى'];
 const CTX_TYPES = [{ v: 'received', l: 'مبلغ سُلّم له لصالح مشروع' }, { v: 'paid', l: 'راتب / دفعة له' }, { v: 'due', l: 'مستحق له (لم يُدفع)' }];
@@ -500,17 +500,25 @@ async function shareStatement(kind, id) {
 }
 
 /* ================= إضافة بيانات الكشوفات ================= */
-const SEED_V = 'kashf-2022-2024';
-async function importSeed() {
-  let data;
-  try { data = await (await fetch('seed-kashf.json', { cache: 'no-store' })).json(); }
+const SEEDS = [
+  { v: 'kashf-2022-2024', f: 'seed-kashf.json', t: 'كشوفات 2022–2024', d: 'حسابات بيتي سعد الشمري وخديجة، عبدالله الكندري، جاسم الكندري، خالد الفيلكاوي، المقاول عبدالقادر، ومصروفات دفتر مزيد.' },
+  { v: 'daftar-2013-2022', f: 'seed-daftar.json', t: 'دفتر الحسابات 2013–2022', d: 'مشاريع الشاليهات وقطعها ومشتريها ودفعاتهم، التسوير والزراعة، حصص مزرعة الجوز، الأراضي غير المبيعة، المعدات، ومصروفات 2021.' }];
+const SEED_V = SEEDS[0].v;
+async function importSeed(v = SEED_V) {
+  const sd = SEEDS.find(x => x.v === v); let data;
+  try { data = await (await fetch(sd.f, { cache: 'no-store' })).json(); }
   catch (e) { alert('تعذّر تحميل ملف الكشوفات — تأكد من الاتصال بالإنترنت.'); return; }
-  const done = (db.meta.seeds || []).includes(SEED_V);
-  if (!confirm(done ? 'سبق إضافة الكشوفات. سيُضاف فقط ما ليس موجوداً. متابعة؟' : `سيتم إضافة ${data.records.length} قيد من كشوفات 2022–2024 إلى بياناتك الحالية. متابعة؟`)) return;
+  const done = (db.meta.seeds || []).includes(v);
+  if (!confirm(done ? 'سبق إضافة الكشوفات. سيُضاف فقط ما ليس موجوداً. متابعة؟' : `سيتم إضافة ${data.records.length} قيد من ${sd.t} إلى بياناتك الحالية. متابعة؟`)) return;
   const have = new Set(TABLES.flatMap(t => db[t].map(r => r.seedKey || '')));
   let added = 0, fetched = 0;
   for (const [i, src] of data.records.entries()) {
-    const key = SEED_V + ':' + (src.id || i);
+    const key = v + ':' + (src.id || i);
+    if (src._update) {
+      const ex = byId(src.t, src.id), pk = (db.meta.patches = db.meta.patches || []);
+      if (ex && !pk.includes(key)) { Object.assign(ex, src._update); pk.push(key); added++; }
+      continue;
+    }
     if (have.has(key) || (src.id && byId(src.t, src.id))) continue;
     const t = src.t, rec = Object.assign({}, src); delete rec.t;
     rec.id = rec.id || uid(); rec.seedKey = key;
@@ -531,7 +539,7 @@ async function importSeed() {
     }
     db[t].push(rec); added++;
   }
-  db.meta.seeds = [...new Set([...(db.meta.seeds || []), SEED_V])];
+  db.meta.seeds = [...new Set([...(db.meta.seeds || []), v])];
   save(); render();
   alert(added ? `تمت إضافة ${added} قيد ✅${fetched ? `\nجُلب سعر الصرف التاريخي لـ ${fetched} قيد` : ''}\n\nالبنود المعلّمة «يحتاج تأكيد» راجعها من صفحة صاحبها.` : 'كل بيانات الكشوفات موجودة مسبقاً.');
 }
@@ -540,8 +548,8 @@ function vMore() {
   const counts = TABLES.map(t => `${S[t].sheet}: ${db[t].length}`).join(' · ');
   const fx = db.meta.fx;
   return `<div class="btns"><button class="btn sec" onclick="openDetail('customers')">👥 العملاء (${db.customers.length})</button><button class="btn sec" onclick="openDetail('contractors')">👷 المقاولون (${db.contractors.length})</button></div>
-  <div class="card"><h3>📥 كشوفات 2022–2024</h3><p class="s" style="color:var(--mut);font-size:13px;margin:0">يضيف حسابات سعد الشمري، خديجة، عبدالله الكندري، جاسم الكندري، خالد الفيلكاوي، والمقاول عبدالقادر، ومصروفات دفتر مزيد — من ملفي الكشوفات. يُضاف مرة واحدة ولا يمسّ بياناتك الحالية.</p>
-    <div class="btns"><button class="btn" onclick="importSeed()">${(db.meta.seeds || []).includes(SEED_V) ? '✅ تمت إضافتها — إعادة الفحص' : '⬇️ إضافة بيانات الكشوفات'}</button></div></div>
+  ${SEEDS.map(x => `<div class="card"><h3>📥 ${x.t}</h3><p class="s" style="color:var(--mut);font-size:13px;margin:0">${x.d} يُضاف مرة واحدة ولا يمسّ بياناتك الحالية.</p>
+    <div class="btns"><button class="btn" onclick="importSeed('${x.v}')">${(db.meta.seeds || []).includes(x.v) ? '✅ تمت إضافتها — إعادة الفحص' : '⬇️ إضافة ' + x.t}</button></div></div>`).join('')}
   <div class="card"><h3>💱 العملات وأسعار الصرف</h3>
     <label>عملة العرض في التقارير</label>
     <div class="chips">${CURS.map(c => `<button class="chip ${dc === c ? 'on' : ''}" onclick="setDc('${c}')">${CUR[c].n} ${CUR[c].s}</button>`).join('')}</div>
