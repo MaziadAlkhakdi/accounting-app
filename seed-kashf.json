@@ -1,0 +1,1758 @@
+{
+"version": "kashf-2022-2024",
+"records": [
+{
+"t": "customers",
+"id": "c_saad",
+"name": "سعد الشمري",
+"kind": "صاحب بيت",
+"notes": ""
+},
+{
+"t": "customers",
+"id": "c_khadija",
+"name": "خديجة",
+"kind": "صاحب بيت",
+"notes": ""
+},
+{
+"t": "customers",
+"id": "c_abdullah",
+"name": "عبدالله الكندري",
+"kind": "صاحب بيت",
+"notes": "بنود «د. عبدالله» في الدفاتر — نسبتها إليه تحتاج تأكيد"
+},
+{
+"t": "customers",
+"id": "c_jasem",
+"name": "جاسم الكندري",
+"kind": "صاحب أرض",
+"notes": "لا توجد قيود باسمه في كشوف 2022–2024"
+},
+{
+"t": "customers",
+"id": "c_khalid",
+"name": "خالد الفيلكاوي",
+"kind": "صاحب بيت",
+"notes": "صفحته في الكشف بلا بيان: مطلوب 1100، وارد 2660، مصروف 1560 (دينار)"
+},
+{
+"t": "contractors",
+"id": "k_abdulqader",
+"name": "عبدالقادر",
+"notes": "المقاول المنفّذ لبيتي سعد وخديجة. أرصدة دفاتره: حساب الليرة الرئيسي 3,435 ₺ في 02/06/2023؛ مصروفات صاحب الحساب حتى إغلاق 4/9/2022: 120,337 ₺؛ ومن 5/9/2022 حتى 29/05/2023: 62,258 ₺؛ دفتر السيارة 19,464 ₺ ودفتر التركتر 13,950 ₺ (أُغلقا). ملاحظة: فاتورة ماء 16,000 ₺ «يوجد شك بهدرها»."
+},
+{
+"t": "projects",
+"id": "p_saad",
+"name": "بيت سعد",
+"customerId": "c_saad",
+"contractValue": 150391,
+"cur": "USD",
+"startDate": "2022-07-01",
+"status": "منتهي",
+"notes": "قيمة العقد = إجمالي الحوالات الواصلة 150,391$. كشف الأرباح: المستلم 55,000 د.ك، المرسل لعبدالقادر 46,400 د.ك، إجمالي المستحق النهائي 1,746.10 د.ك"
+},
+{
+"t": "projects",
+"id": "p_saad_x",
+"name": "أعمال إضافية – سعد",
+"customerId": "c_saad",
+"contractValue": 750,
+"cur": "KWD",
+"startDate": "2023-06-20",
+"status": "جاري",
+"notes": "عمولة أرض عيسى 150 + رخام المدخل الإضافي 450 + سيراميك غرفة الخادمة 150"
+},
+{
+"t": "projects",
+"id": "p_khadija",
+"name": "بيت خديجة",
+"customerId": "c_khadija",
+"contractValue": 66000,
+"cur": "USD",
+"startDate": "2022-05-24",
+"status": "منتهي",
+"notes": "اكتمل البيت وبقي تعديل الدفن بالصيف. كشف الأرباح: المستلم 23,900 د.ك، المرسل 20,328 د.ك، صافي الربح 1,544.96 د.ك، نسبة عبدالقادر 231.74 د.ك"
+},
+{
+"t": "projects",
+"id": "p_khadija_x",
+"name": "أعمال إضافية – خديجة",
+"customerId": "c_khadija",
+"contractValue": 285,
+"cur": "KWD",
+"startDate": "2023-06-20",
+"status": "جاري",
+"notes": "صب حول البيت 130 + أنبوب تصريف إضافي 65 + تركيب الأنبوب 60 + تبديل قفل 30"
+},
+{
+"t": "projects",
+"id": "p_abdullah",
+"name": "معاملات بيت د. عبدالله",
+"customerId": "c_abdullah",
+"contractValue": 0,
+"cur": "KWD",
+"startDate": "2022-09-20",
+"status": "جاري",
+"notes": "قيمة العقد غير مذكورة في الكشوف — عدّلها. البنود تحتاج تأكيد"
+},
+{
+"t": "receipts",
+"date": "2022-07-01",
+"ref": "p:p_saad",
+"amount": 12000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الأولى (1 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-07-18",
+"ref": "p:p_saad",
+"amount": 10000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الأولى (2 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-08-12",
+"ref": "p:p_saad",
+"amount": 8000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الأولى (3 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-09-08",
+"ref": "p:p_saad",
+"amount": 15000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثانية – النصف الأول"
+},
+{
+"t": "receipts",
+"date": "2022-09-26",
+"ref": "p:p_saad",
+"amount": 15000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثانية – النصف الثاني"
+},
+{
+"t": "receipts",
+"date": "2022-10-05",
+"ref": "p:p_saad",
+"amount": 15000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثالثة – النصف الأول"
+},
+{
+"t": "receipts",
+"date": "2022-11-09",
+"ref": "p:p_saad",
+"amount": 15000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثالثة – النصف الثاني"
+},
+{
+"t": "receipts",
+"date": "2022-12-10",
+"ref": "p:p_saad",
+"amount": 15000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الرابعة – الجزء الأول"
+},
+{
+"t": "receipts",
+"date": "2023-02-11",
+"ref": "p:p_saad",
+"amount": 5000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الرابعة – الجزء الثاني"
+},
+{
+"t": "receipts",
+"date": "2023-03-08",
+"ref": "p:p_saad",
+"amount": 10000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الرابعة – الجزء الأخير"
+},
+{
+"t": "receipts",
+"date": "2023-01-24",
+"ref": "p:p_saad",
+"amount": 5000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الفروقات: الأبواب الألمنيوم"
+},
+{
+"t": "receipts",
+"date": "2023-01-31",
+"ref": "p:p_saad",
+"amount": 23000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "سداد باقي الفروقات"
+},
+{
+"t": "receipts",
+"date": "2023-02-11",
+"ref": "p:p_saad",
+"amount": 2391,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الناقص من الفروقات بسبب إلغاء الخصم"
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 16000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "بروجيه",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "2022-06-12",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 18000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "سيراميك سعد"
+},
+{
+"t": "projectCosts",
+"date": "2022-05-22",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 5200,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "لاصق سيراميك"
+},
+{
+"t": "projectCosts",
+"date": "2022-05-24",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 44200,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "باركيه"
+},
+{
+"t": "projectCosts",
+"date": "2022-05-15",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 50000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "درابزين ألمنيوم"
+},
+{
+"t": "projectCosts",
+"date": "2022-04-30",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 15000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "صبغ"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-22",
+"projectId": "p_saad",
+"category": "أخرى",
+"amount": 39875,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "الكهربائيات"
+},
+{
+"t": "projectCosts",
+"date": "2022-05-03",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 21000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "سقوف الحمام"
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 26000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "مغسلة الضيوف (زادت من 15000)",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "2022-06-20",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 18000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "الصحيات مع النواعم"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-20",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 20000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تنظيف أطراف البيت"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-01",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 23000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "رخام مدخل البيت"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-14",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 6000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "زيادة سيراميك"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-20",
+"projectId": "p_saad",
+"category": "تصميم وإشراف",
+"amount": 10000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "حساب المهندسة"
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 5450,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "عارف إنشاءات – لاصق سيراميك",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 2500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "وقود",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 7800,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "أجرة بلدوزر",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 12150,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "متفرقات ديزل ومولد",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 6000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "كاميرات",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "تصميم وإشراف",
+"amount": 2800,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "خارطجي يوليو وأغسطس",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "تصميم وإشراف",
+"amount": 12000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "أجرة شانتي شيف",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 4000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "صبغ",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 1200,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تونا",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "أخرى",
+"amount": 12000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "زيادة كهرباء",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 3500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تنظيف وصبغ",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 10500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "عتبات وصبغ",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 7000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "زيادة الدرابزين – مجاهد",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 2500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "صبغ التسرب",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 4500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تصليح الرخام",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 2000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "معجون الأبواب",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 2700,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "زيادات السلم – مجاهد",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 1500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تنصيب المطبخ",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 3500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تنظيف بلدوزر",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "أخرى",
+"amount": 36500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "فرق غير مفصّل للوصول إلى مجموع عجز سعد في الكشف (452,375) — يحتاج تأكيد",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "2022-05-11",
+"projectId": "p_saad",
+"category": "أخرى",
+"amount": 40000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "دين أشرف يلماز"
+},
+{
+"t": "projectCosts",
+"date": "2022-05-22",
+"projectId": "p_saad",
+"category": "أخرى",
+"amount": 6000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "عارف إنشاءات"
+},
+{
+"t": "projectCosts",
+"date": "2022-05-22",
+"projectId": "p_saad",
+"category": "أخرى",
+"amount": 15000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تشطيب أبيض"
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 10000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "أسطى الرخام",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "أخرى",
+"amount": 50000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "مطبخ سعد",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 4000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "صبغ وديزل",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_saad",
+"category": "أخرى",
+"amount": 140000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تأمين بيت سعد (دفتر مزيد)",
+"fx": {
+"KWD": 0.307,
+"TRY": 23.04,
+"src": "سعر الكشف (6,026.77 د.ك = 452,375 ₺)"
+}
+},
+{
+"t": "receipts",
+"date": "2022-05-24",
+"ref": "p:p_khadija",
+"amount": 10000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الأولى (1 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-06-03",
+"ref": "p:p_khadija",
+"amount": 1200,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الأولى (2 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-06-14",
+"ref": "p:p_khadija",
+"amount": 5300,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الأولى (3 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-06-24",
+"ref": "p:p_khadija",
+"amount": 10000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثانية (1 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-07-19",
+"ref": "p:p_khadija",
+"amount": 1730,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثانية (2 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-07-29",
+"ref": "p:p_khadija",
+"amount": 4720,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثانية (3 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-08-14",
+"ref": "p:p_khadija",
+"amount": 4000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثالثة (1 من 2)"
+},
+{
+"t": "receipts",
+"date": "2022-08-30",
+"ref": "p:p_khadija",
+"amount": 12500,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الثالثة (2 من 2)"
+},
+{
+"t": "receipts",
+"date": "2022-10-05",
+"ref": "p:p_khadija",
+"amount": 6000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الرابعة (1 من 3)"
+},
+{
+"t": "receipts",
+"date": "2022-11-07",
+"ref": "p:p_khadija",
+"amount": 6500,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الرابعة (2 من 3)"
+},
+{
+"t": "receipts",
+"date": "2023-01-03",
+"ref": "p:p_khadija",
+"amount": 4000,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "الدفعة الرابعة (3 من 3)"
+},
+{
+"t": "receipts",
+"date": "",
+"ref": "p:p_khadija",
+"amount": 50,
+"cur": "USD",
+"method": "تحويل بنكي",
+"notes": "فرق للوصول إلى 66,000$ المستلم كاملاً حسب الكشف — يحتاج تأكيد",
+"fx": {
+"KWD": 0.307,
+"TRY": 23,
+"src": "تقديري 2023"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 16000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "بروجيه",
+"fx": {
+"KWD": 0.307,
+"TRY": 21.63,
+"src": "سعر الكشف (1,927.04 د.ك = 135,800 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "2023-06-23",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 10000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "صب حول البيت"
+},
+{
+"t": "projectCosts",
+"date": "2022-05-03",
+"projectId": "p_khadija",
+"category": "أخرى",
+"amount": 41500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "تدفئة (دفعات 20000 + 11500 + جهاز 10000)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-14",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 8000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "أنبوب تصريف ودفنه"
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 22000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "سلم",
+"fx": {
+"KWD": 0.307,
+"TRY": 21.63,
+"src": "سعر الكشف (1,927.04 د.ك = 135,800 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 13500,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "سيراميك إضافي",
+"fx": {
+"KWD": 0.307,
+"TRY": 21.63,
+"src": "سعر الكشف (1,927.04 د.ك = 135,800 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_khadija",
+"category": "معدات",
+"amount": 3800,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "بلدوزر",
+"fx": {
+"KWD": 0.307,
+"TRY": 21.63,
+"src": "سعر الكشف (1,927.04 د.ك = 135,800 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 4000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "عتبات وتصليح",
+"fx": {
+"KWD": 0.307,
+"TRY": 21.63,
+"src": "سعر الكشف (1,927.04 د.ك = 135,800 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_khadija",
+"category": "معدات",
+"amount": 4000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "صبغ وديزل",
+"fx": {
+"KWD": 0.307,
+"TRY": 21.63,
+"src": "سعر الكشف (1,927.04 د.ك = 135,800 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 13000,
+"cur": "TRY",
+"supplier": "عبدالقادر",
+"notes": "بوكس كهرباء",
+"fx": {
+"KWD": 0.307,
+"TRY": 21.63,
+"src": "سعر الكشف (1,927.04 د.ك = 135,800 ₺)"
+}
+},
+{
+"t": "projectCosts",
+"date": "2022-09-20",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 1000,
+"cur": "TRY",
+"supplier": "",
+"notes": "سحب نقد – رسوم الطابو — يحتاج تأكيد"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-20",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 261,
+"cur": "TRY",
+"supplier": "",
+"notes": "رسوم بيت د. عبدالله — يحتاج تأكيد"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-20",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 116,
+"cur": "TRY",
+"supplier": "",
+"notes": "رسوم بيت د. عبدالله — يحتاج تأكيد"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-20",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 117,
+"cur": "TRY",
+"supplier": "",
+"notes": "رسوم بيت د. عبدالله — يحتاج تأكيد"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-26",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 1045,
+"cur": "TRY",
+"supplier": "",
+"notes": "رسوم إدارية وضريبة بيت د. عبدالله — يحتاج تأكيد"
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 2542,
+"cur": "TRY",
+"supplier": "",
+"notes": "إكمال معاملة الطابو ودفع الرسوم والضريبة (تم السداد، الرصيد صفر) — يحتاج تأكيد",
+"fx": {
+"KWD": 0.307,
+"TRY": 18.6,
+"src": "تقديري 2022"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 10000,
+"cur": "TRY",
+"supplier": "",
+"notes": "فندق عبدالله (دفتر مزيد) — يحتاج تأكيد",
+"fx": {
+"KWD": 0.307,
+"TRY": 18.6,
+"src": "تقديري 2022"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 20000,
+"cur": "TRY",
+"supplier": "",
+"notes": "مصرف تنقل عبدالله — يحتاج تأكيد",
+"fx": {
+"KWD": 0.307,
+"TRY": 18.6,
+"src": "تقديري 2022"
+}
+},
+{
+"t": "projectCosts",
+"date": "",
+"projectId": "p_abdullah",
+"category": "أخرى",
+"amount": 45000,
+"cur": "TRY",
+"supplier": "",
+"notes": "تحويل أجرة المحامي الجديد – سفرة شهر 11 عبدالله — يحتاج تأكيد",
+"fx": {
+"KWD": 0.307,
+"TRY": 18.6,
+"src": "تقديري 2022"
+}
+},
+{
+"t": "contractorTx",
+"date": "",
+"contractorId": "k_abdulqader",
+"type": "received",
+"amount": 46400,
+"amount_USD": 150391,
+"cur": "KWD",
+"projectId": "p_saad",
+"notes": "المرسل له لبيت سعد (150,391$)",
+"fx": {
+"KWD": 0.3085,
+"TRY": 18.6,
+"src": "تقديري 2022"
+}
+},
+{
+"t": "contractorTx",
+"date": "",
+"contractorId": "k_abdulqader",
+"type": "received",
+"amount": 20328,
+"amount_USD": 66000,
+"cur": "KWD",
+"projectId": "p_khadija",
+"notes": "المرسل له لبيت خديجة (66,000$)",
+"fx": {
+"KWD": 0.3085,
+"TRY": 18.6,
+"src": "تقديري 2022"
+}
+},
+{
+"t": "contractorTx",
+"date": "",
+"contractorId": "k_abdulqader",
+"type": "due",
+"amount": 231.74,
+"cur": "KWD",
+"projectId": "p_khadija",
+"notes": "نسبته 15% من صافي ربح بيت خديجة",
+"fx": {
+"KWD": 0.307,
+"TRY": 32,
+"src": "تقديري 2024"
+}
+},
+{
+"t": "contractorTx",
+"date": "2022-06-30",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 6000,
+"cur": "TRY",
+"notes": "راتب عبدالقادر وبشار"
+},
+{
+"t": "contractorTx",
+"date": "2022-08-18",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب الشهر السابع"
+},
+{
+"t": "contractorTx",
+"date": "2022-09-04",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب الشهر الثامن"
+},
+{
+"t": "contractorTx",
+"date": "2022-10-05",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب الشهر التاسع"
+},
+{
+"t": "contractorTx",
+"date": "2022-11-01",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب الشهر العاشر"
+},
+{
+"t": "contractorTx",
+"date": "2022-12-01",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب شهر 11"
+},
+{
+"t": "contractorTx",
+"date": "2023-01-01",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب شهر 12"
+},
+{
+"t": "contractorTx",
+"date": "2023-02-02",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب شهر 1"
+},
+{
+"t": "contractorTx",
+"date": "2023-02-25",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب شهر 2"
+},
+{
+"t": "contractorTx",
+"date": "2023-03-30",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب الشهر الثالث"
+},
+{
+"t": "contractorTx",
+"date": "2023-05-02",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 4000,
+"cur": "TRY",
+"notes": "راتب الشهر الرابع"
+},
+{
+"t": "contractorTx",
+"date": "2023-06-02",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 2000,
+"cur": "TRY",
+"notes": "باقي راتب الشهر الخامس"
+},
+{
+"t": "contractorTx",
+"date": "2023-05-04",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 12508,
+"cur": "TRY",
+"notes": "خلايا نحل مع البدلة والمعدات"
+},
+{
+"t": "contractorTx",
+"date": "",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 2000,
+"cur": "TRY",
+"notes": "راتب عبدالقادر (دفتر مزيد)",
+"fx": {
+"KWD": 0.307,
+"TRY": 32,
+"src": "تقديري 2024"
+}
+},
+{
+"t": "contractorTx",
+"date": "",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب شهر – عبدالقادر (دفتر مزيد)",
+"fx": {
+"KWD": 0.307,
+"TRY": 32,
+"src": "تقديري 2024"
+}
+},
+{
+"t": "contractorTx",
+"date": "",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000,
+"cur": "TRY",
+"notes": "راتب – عبدالقادر (دفتر مزيد)",
+"fx": {
+"KWD": 0.307,
+"TRY": 32,
+"src": "تقديري 2024"
+}
+},
+{
+"t": "contractorTx",
+"date": "",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 6000,
+"cur": "TRY",
+"notes": "رسوم إدارية عبدالقادر",
+"fx": {
+"KWD": 0.307,
+"TRY": 32,
+"src": "تقديري 2024"
+}
+},
+{
+"t": "projects",
+"id": "p_khadija_r",
+"name": "تصليحات بيت خديجة 2024",
+"customerId": "c_khadija",
+"contractValue": 0,
+"cur": "KWD",
+"startDate": "2024-01-04",
+"status": "جاري",
+"notes": "مصاريف تصليح دفعتها الشركة بعد التسليم (دفتر مزيد 2024). حدّد إن كانت تُحسب عليها وعدّل قيمة العقد"
+},
+{
+"t": "expenses",
+"date": "2024-01-02",
+"category": "مزارع",
+"amount": 7500,
+"cur": "TRY",
+"notes": "مصاريف مزرعة البندق"
+},
+{
+"t": "expenses",
+"date": "2024-01-04",
+"category": "رواتب",
+"amount": 4000,
+"cur": "TRY",
+"notes": "راتب عثمان شهر 12"
+},
+{
+"t": "expenses",
+"date": "2024-01-04",
+"category": "مزارع",
+"amount": 14000,
+"cur": "TRY",
+"notes": "نصف مصاريف الجوز لسنة 23"
+},
+{
+"t": "projectCosts",
+"date": "2024-01-04",
+"projectId": "p_khadija_r",
+"category": "عمالة",
+"amount": 9500,
+"cur": "TRY",
+"supplier": "",
+"notes": "مصاريف تصليح خديجة"
+},
+{
+"t": "expenses",
+"date": "2024-01-15",
+"category": "محاسبة وضرائب",
+"amount": 6700,
+"cur": "TRY",
+"notes": "محاسبة مدينة"
+},
+{
+"t": "expenses",
+"date": "2024-01-31",
+"category": "رواتب",
+"amount": 4000,
+"cur": "TRY",
+"notes": "راتب عثمان يناير"
+},
+{
+"t": "expenses",
+"date": "2024-02-13",
+"category": "أخرى",
+"amount": 4000,
+"cur": "TRY",
+"notes": "حسين – دفعة للجوز"
+},
+{
+"t": "expenses",
+"date": "2024-02-06",
+"category": "محاسبة وضرائب",
+"amount": 5000,
+"cur": "TRY",
+"notes": "حسين – أجرة المحاسب مدينة ولطيفة، يناير"
+},
+{
+"t": "expenses",
+"date": "2024-03-07",
+"category": "محاسبة وضرائب",
+"amount": 6125,
+"cur": "TRY",
+"notes": "حسين – ضرائب البقي والشركة"
+},
+{
+"t": "expenses",
+"date": "2024-03-18",
+"category": "مزارع",
+"amount": 5000,
+"cur": "TRY",
+"notes": "حسين – دفعة مهندس الجوز"
+},
+{
+"t": "projectCosts",
+"date": "2024-03-21",
+"projectId": "p_khadija_r",
+"category": "عمالة",
+"amount": 21500,
+"cur": "TRY",
+"supplier": "عثمان",
+"notes": "عثمان – تصليحات خديجة، الجورة وباب السقف"
+},
+{
+"t": "expenses",
+"date": "2024-03-21",
+"category": "رسوم حكومية",
+"amount": 4805,
+"cur": "TRY",
+"notes": "مخلص – معاملات تأمين الوانيت"
+},
+{
+"t": "expenses",
+"date": "2024-03-28",
+"category": "محاسبة وضرائب",
+"amount": 5630,
+"cur": "TRY",
+"notes": "حسين – محاسبة شركتين وضريبة"
+},
+{
+"t": "projectCosts",
+"date": "2024-04-09",
+"projectId": "p_khadija_r",
+"category": "عمالة",
+"amount": 30000,
+"cur": "TRY",
+"supplier": "عثمان",
+"notes": "عثمان – دفعة شغل خديجة مخزن"
+},
+{
+"t": "expenses",
+"date": "2024-05-26",
+"category": "صيانة",
+"amount": 12000,
+"cur": "TRY",
+"notes": "أجرة بلدوزر تنظيف"
+},
+{
+"t": "expenses",
+"date": "2024-05-26",
+"category": "صيانة",
+"amount": 6000,
+"cur": "TRY",
+"notes": "أجرة تصليح السور"
+},
+{
+"t": "projectCosts",
+"date": "2024-06-09",
+"projectId": "p_khadija_r",
+"category": "عمالة",
+"amount": 15630,
+"cur": "TRY",
+"supplier": "عثمان",
+"notes": "عثمان – تصليحات خديجة"
+},
+{
+"t": "expenses",
+"date": "2024-06-09",
+"category": "رواتب",
+"amount": 15000,
+"cur": "TRY",
+"notes": "عثمان – راتب 3 شهور"
+},
+{
+"t": "expenses",
+"date": "2024-06-26",
+"category": "محاسبة وضرائب",
+"amount": 7090,
+"cur": "TRY",
+"notes": "حسين – محاسبة ودفتر"
+},
+{
+"t": "expenses",
+"date": "2024-07-01",
+"category": "محاسبة وضرائب",
+"amount": 7090,
+"cur": "TRY",
+"notes": "أجرة المحاسب حسين – 7/24"
+},
+{
+"t": "expenses",
+"date": "2024-08-01",
+"category": "محاسبة وضرائب",
+"amount": 7090,
+"cur": "TRY",
+"notes": "أجرة المحاسب حسين – 8/24"
+},
+{
+"t": "expenses",
+"date": "2024-09-01",
+"category": "محاسبة وضرائب",
+"amount": 7090,
+"cur": "TRY",
+"notes": "أجرة المحاسب حسين – 9/24"
+},
+{
+"t": "expenses",
+"date": "2024-10-01",
+"category": "محاسبة وضرائب",
+"amount": 7090,
+"cur": "TRY",
+"notes": "أجرة المحاسب حسين – 10/24"
+},
+{
+"t": "expenses",
+"date": "2024-11-01",
+"category": "محاسبة وضرائب",
+"amount": 7090,
+"cur": "TRY",
+"notes": "أجرة المحاسب حسين – 11/24"
+},
+{
+"t": "expenses",
+"date": "2024-12-01",
+"category": "محاسبة وضرائب",
+"amount": 7090,
+"cur": "TRY",
+"notes": "أجرة المحاسب حسين – 12/24"
+},
+{
+"t": "expenses",
+"date": "",
+"category": "كهرباء وماء",
+"amount": 16000,
+"cur": "TRY",
+"notes": "فاتورة الماء (يوجد شك بهدرها) — يحتاج مراجعة",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "صيانة",
+"amount": 15000,
+"cur": "TRY",
+"notes": "سيف – جام التركتر",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "صيانة",
+"amount": 77000,
+"cur": "TRY",
+"notes": "حسين – تصليح سقف البيت",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "محاسبة وضرائب",
+"amount": 7000,
+"cur": "TRY",
+"notes": "أجرة المحاسبة",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "محاسبة وضرائب",
+"amount": 962,
+"cur": "TRY",
+"notes": "ضرائب",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "رواتب",
+"amount": 10000,
+"cur": "TRY",
+"notes": "مكافأة أوغلو (نقداً)",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "رواتب",
+"amount": 6000,
+"cur": "TRY",
+"notes": "مكافأة محمود – ترجمة",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "رسوم حكومية",
+"amount": 8000,
+"cur": "TRY",
+"notes": "مصرف ترجمة يثرب",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "محاسبة وضرائب",
+"amount": 32000,
+"cur": "TRY",
+"notes": "تصديق دفاتر المحاسبة",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "رسوم حكومية",
+"amount": 29000,
+"cur": "TRY",
+"notes": "مصرف وكالات",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "أخرى",
+"amount": 1000,
+"cur": "TRY",
+"notes": "هدية ليث",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "رسوم حكومية",
+"amount": 5000,
+"cur": "TRY",
+"notes": "إلغاء وكالات",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "رسوم حكومية",
+"amount": 4000,
+"cur": "TRY",
+"notes": "محمود – ترجمة (نقداً)",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "أخرى",
+"amount": 6000,
+"cur": "TRY",
+"notes": "سيف – نقل",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "",
+"category": "رسوم حكومية",
+"amount": 6000,
+"cur": "TRY",
+"notes": "ترجمة وعمل وكالة المحامي (نقداً)",
+"fx": {
+"KWD": 0.307,
+"TRY": 40,
+"src": "تقديري 2025"
+}
+},
+{
+"t": "expenses",
+"date": "2026-03-01",
+"category": "أخرى",
+"amount": 15000,
+"cur": "TRY",
+"notes": "قرض لسيف"
+}
+]
+}

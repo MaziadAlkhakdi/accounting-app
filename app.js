@@ -1,7 +1,7 @@
 'use strict';
 /* ================= البيانات والتخزين ================= */
 const DBKEY = 'kw_company_acc_v1';
-const TABLES = ['lands', 'customers', 'sales', 'projects', 'receipts', 'projectCosts', 'expenses', 'partners', 'partnerTx'];
+const TABLES = ['lands', 'customers', 'sales', 'projects', 'receipts', 'projectCosts', 'expenses', 'partners', 'partnerTx', 'contractors', 'contractorTx'];
 let db = loadDb();
 
 function loadDb() {
@@ -83,8 +83,10 @@ const refLabel = ref => {
 
 /* ================= تعريف الجداول ================= */
 const CAT_COST = ['مواد بناء', 'عمالة', 'مقاول باطن', 'معدات', 'تصاريح ورسوم', 'تصميم وإشراف', 'أخرى'];
-const CAT_EXP = ['رواتب', 'إيجار', 'كهرباء وماء', 'مواصلات ووقود', 'تسويق', 'رسوم حكومية', 'صيانة', 'ضيافة', 'أخرى'];
+const CAT_EXP = ['رواتب', 'محاسبة وضرائب', 'مزارع', 'إيجار', 'كهرباء وماء', 'مواصلات ووقود', 'تسويق', 'رسوم حكومية', 'صيانة', 'ضيافة', 'أخرى'];
 const PAY_METHODS = ['نقدي', 'تحويل بنكي', 'شيك', 'كي نت'];
+const CUST_KINDS = ['صاحب بيت', 'صاحب أرض', 'مشتري أرض', 'أخرى'];
+const CTX_TYPES = [{ v: 'received', l: 'مبلغ سُلّم له لصالح مشروع' }, { v: 'paid', l: 'راتب / دفعة له' }, { v: 'due', l: 'مستحق له (لم يُدفع)' }];
 const custOpts = () => db.customers.map(c => ({ v: c.id, l: c.name }));
 const F_NOTES = { k: 'notes', l: 'ملاحظات', t: 'textarea' };
 
@@ -94,7 +96,8 @@ const S = {
     { k: 'area', l: 'المساحة م²', t: 'number' }, { k: 'cost', l: 'تكلفة الشراء', t: 'money' },
     { k: 'price', l: 'سعر البيع المطلوب', t: 'money' }, F_NOTES] },
   customers: { title: 'عميل', sheet: 'العملاء', fields: [
-    { k: 'name', l: 'الاسم', req: 1 }, { k: 'phone', l: 'الهاتف' }, { k: 'civilId', l: 'الرقم المدني' }, F_NOTES] },
+    { k: 'name', l: 'الاسم', req: 1 }, { k: 'kind', l: 'النوع', t: 'select', opts: CUST_KINDS },
+    { k: 'phone', l: 'الهاتف' }, { k: 'civilId', l: 'الرقم المدني' }, F_NOTES] },
   sales: { title: 'بيع أرض', sheet: 'المبيعات', fields: [
     { k: 'date', l: 'التاريخ', t: 'date', req: 1 },
     { k: 'landId', l: 'القطعة', t: 'select', req: 1, auto: ['lands', 'plot'], opts: () => db.lands.map(l => ({ v: l.id, l: landLabel(l), alt: [String(l.plot)] })) },
@@ -132,6 +135,14 @@ const S = {
     { k: 'partnerId', l: 'الشريك', t: 'select', req: 1, auto: ['partners', 'name'], opts: () => db.partners.map(p => ({ v: p.id, l: p.name })) },
     { k: 'type', l: 'نوع الحركة', t: 'select', req: 1, opts: [{ v: 'capital', l: 'إيداع رأس مال' }, { v: 'withdrawal', l: 'سحب / توزيع أرباح' }] },
     { k: 'amount', l: 'المبلغ', t: 'money', req: 1 }, F_NOTES] },
+  contractors: { title: 'مقاول', sheet: 'المقاولون', fields: [
+    { k: 'name', l: 'اسم المقاول', req: 1 }, { k: 'phone', l: 'الهاتف' }, F_NOTES] },
+  contractorTx: { title: 'حركة مقاول', sheet: 'حركات المقاولين', fields: [
+    { k: 'date', l: 'التاريخ', t: 'date' },
+    { k: 'contractorId', l: 'المقاول', t: 'select', req: 1, auto: ['contractors', 'name'], opts: () => db.contractors.map(c => ({ v: c.id, l: c.name })) },
+    { k: 'type', l: 'نوع الحركة', t: 'select', req: 1, opts: CTX_TYPES },
+    { k: 'projectId', l: 'المشروع (اختياري)', t: 'select', opts: () => db.projects.map(p => ({ v: p.id, l: p.name })) },
+    { k: 'amount', l: 'المبلغ', t: 'money', req: 1 }, F_NOTES] },
 };
 const normOpts = f => (typeof f.opts === 'function' ? f.opts() : f.opts).map(o => typeof o === 'string' ? { v: o, l: o } : o);
 
@@ -140,8 +151,9 @@ const DEPENDS = {
   lands: id => db.sales.some(s => s.landId === id) || db.projects.some(p => p.landId === id),
   customers: id => db.sales.some(s => s.customerId === id) || db.projects.some(p => p.customerId === id),
   sales: id => db.receipts.some(r => r.ref === 's:' + id),
-  projects: id => db.receipts.some(r => r.ref === 'p:' + id) || db.projectCosts.some(c => c.projectId === id),
+  projects: id => db.receipts.some(r => r.ref === 'p:' + id) || db.projectCosts.some(c => c.projectId === id) || db.contractorTx.some(c => c.projectId === id),
   partners: id => db.partnerTx.some(t => t.partnerId === id),
+  contractors: id => db.contractorTx.some(t => t.contractorId === id),
 };
 
 // تعبئة العملات للسجلات القديمة (كانت بالدينار فقط)
@@ -211,7 +223,7 @@ function render() {
   const d = stack[stack.length - 1];
   let html;
   if (d) {
-    html = ({ land: vLand, project: vProject, partner: vPartner, customer: vCustomer, customers: vCustomers })[d.type](d.id);
+    html = ({ land: vLand, project: vProject, partner: vPartner, customer: vCustomer, customers: vCustomers, contractor: vContractor, contractors: vContractors })[d.type](d.id);
   } else {
     $('#title').textContent = TAB_TITLES[tab];
     html = ({ home: vHome, lands: vLands, projects: vProjects, partners: vPartners, expenses: vExpenses, more: vMore })[tab]();
@@ -252,6 +264,7 @@ function vHome() {
     <button class="btn sec" onclick="openForm('projectCosts')">+ تكلفة مشروع</button>
     <button class="btn sec" onclick="openForm('expenses')">+ مصروف</button>
   </div>
+  <div class="btns"><button class="btn sec" onclick="openDetail('customers')">👥 صفحات العملاء (${db.customers.length})</button><button class="btn sec" onclick="openDetail('contractors')">👷 صفحات المقاولين (${db.contractors.length})</button></div>
   <div class="sec-title">آخر الحركات</div>
   ${recent.length ? recent.map(r => item(r.e, esc(r.t), r.d, `<span class="${cls(r.a)}">${fmt(r.a)}</span>`)).join('') : empty('لا توجد حركات بعد.<br>ابدأ بإضافة الأراضي والشركاء، أو استورد ملفات Excel من قسم "المزيد".')}`;
 }
@@ -381,30 +394,154 @@ function custBalance(cid) {
   const sales = db.sales.filter(s => s.customerId === cid), projs = db.projects.filter(p => p.customerId === cid);
   const total = sumM(sales, 'price') + sumM(projs, 'contractValue');
   const paid = sales.reduce((a, s) => a + paidFor('s:' + s.id), 0) + projs.reduce((a, p) => a + paidFor('p:' + p.id), 0);
-  return { sales, projs, total, paid, rem: total - paid };
+  const cost = projs.reduce((a, p) => a + sumM(db.projectCosts.filter(c => c.projectId === p.id), 'amount'), 0);
+  return { sales, projs, total, paid, cost, rem: total - paid };
 }
 function vCustomers() {
   $('#title').textContent = 'العملاء';
-  return (db.customers.map(c => { const b = custBalance(c.id); return item(`openDetail('customer','${c.id}')`, esc(c.name), esc(c.phone || ''), b.rem ? `<span class="warn">${fmt(b.rem)}</span>` : ''); }).join('') || empty('لا يوجد عملاء'))
-    + `<button class="fab" onclick="openForm('customers')">+</button>`;
+  const kinds = [...CUST_KINDS, ''];
+  const html = kinds.map(k => {
+    const list = db.customers.filter(c => (c.kind || '') === k || (!k && c.kind && !CUST_KINDS.includes(c.kind)));
+    if (!list.length) return '';
+    return `<div class="sec-title">${k ? (k === 'صاحب بيت' ? 'أصحاب البيوت' : k === 'صاحب أرض' ? 'أصحاب الأراضي' : k === 'مشتري أرض' ? 'مشترو الأراضي' : 'أخرى') : 'بدون تصنيف'} (${list.length})</div>` +
+      list.map(c => { const b = custBalance(c.id); return item(`openDetail('customer','${c.id}')`, esc(c.name), esc(c.phone || '') + (b.projs.length || b.sales.length ? ` · ${b.projs.length + b.sales.length} عمل` : ''), b.rem ? `<span class="warn">${fmt(b.rem)}</span>` : ''); }).join('');
+  }).join('');
+  return (html || empty('لا يوجد عملاء')) + `<button class="fab" onclick="openForm('customers')">+</button>`;
 }
 function vCustomer(id) {
   const c = byId('customers', id); if (!c) { setTimeout(goBack, 0); return ''; }
   $('#title').textContent = c.name;
   const b = custBalance(id);
-  return `<div class="card">${c.phone ? row('الهاتف', `<a href="tel:${esc(c.phone)}">${esc(c.phone)}</a>`) : ''}${c.civilId ? row('الرقم المدني', esc(c.civilId)) : ''}
+  const projBlock = p => {
+    const st = projStats(p);
+    const rs = db.receipts.filter(r => r.ref === 'p:' + p.id).sort((x, y) => (x.date || '').localeCompare(y.date || ''));
+    return `<div class="card"><h3><a href="#" onclick="openDetail('project','${p.id}');return false">🏗️ ${esc(p.name)}</a> <span class="badge ${p.status === 'منتهي' ? '' : 'amb'}">${esc(p.status || 'جاري')}</span></h3>
+      ${row('قيمة العقد', money(mv(p, 'contractValue')) + origNote(p, 'contractValue'))}${row('المدفوع', money(st.paid), 'pos')}${row('المتبقي عليه', money(st.remaining), st.remaining > 0 ? 'warn' : '')}${row('المصروف على المشروع', money(st.cost), 'neg')}
+      ${p.notes ? `<div class="s" style="color:var(--mut);font-size:12px;margin-top:6px">${esc(p.notes)}</div>` : ''}
+      <details><summary class="s" style="cursor:pointer;margin-top:8px;color:var(--g)">الدفعات (${rs.length}) والمصروفات (${st.costs.length})</summary>
+      ${rs.map(r => row((r.date || '—') + ' · ' + esc(r.notes || 'دفعة'), `<span class="pos">${fmt(mv(r, 'amount'))}</span>${origNote(r, 'amount')}`)).join('')}
+      ${st.costs.slice().sort((x, y) => (x.date || '').localeCompare(y.date || '')).map(k => row((k.date || '—') + ' · ' + esc(k.notes || k.category || ''), `<span class="neg">${fmt(mv(k, 'amount'))}</span>${origNote(k, 'amount')}`)).join('')}</details></div>`;
+  };
+  return `<div class="card">${row('النوع', esc(c.kind || '—'))}${c.phone ? row('الهاتف', `<a href="tel:${esc(c.phone)}">${esc(c.phone)}</a>`) : ''}${c.civilId ? row('الرقم المدني', esc(c.civilId)) : ''}
     ${row('إجمالي العقود', money(b.total))}${row('المدفوع', money(b.paid), 'pos')}${row('المتبقي عليه', money(b.rem), b.rem > 0 ? 'warn' : '')}
-    <div class="btns"><button class="btn sec sm" onclick="${edit('customers', id)}">✏️ تعديل</button></div></div>
-    <div class="sec-title">مشترياته وعقوده</div>
+    ${c.notes ? `<div class="s" style="color:var(--mut);font-size:13px;margin-top:6px">${esc(c.notes)}</div>` : ''}
+    <div class="btns"><button class="btn" onclick="shareStatement('customer','${id}')">📤 مشاركة كشف الحساب</button><button class="btn sec sm" onclick="${edit('customers', id)}">✏️ تعديل</button></div></div>
+    <div class="btns"><button class="btn sec" onclick="openForm('projects',null,{customerId:'${id}'})">+ مشروع / عمل</button><button class="btn sec" onclick="openForm('sales',null,{customerId:'${id}'})">+ بيع أرض</button></div>
+    <div class="sec-title">أعماله (${b.projs.length + b.sales.length})</div>
+    ${b.projs.map(projBlock).join('')}
     ${b.sales.map(s => item(`openDetail('land','${s.landId}')`, esc(landLabel(byId('lands', s.landId))), 'بيع أرض · ' + s.date + ' · متبقي ' + fmt(mv(s, 'price') - paidFor('s:' + s.id)), fmt(mv(s, 'price')))).join('')}
-    ${b.projs.map(p => item(`openDetail('project','${p.id}')`, esc(p.name), 'مشروع بناء · متبقي ' + fmt(mv(p, 'contractValue') - paidFor('p:' + p.id)), fmt(mv(p, 'contractValue')))).join('')}
-    ${!b.sales.length && !b.projs.length ? empty('لا يوجد') : ''}`;
+    ${!b.sales.length && !b.projs.length ? empty('لا توجد أعمال مسجّلة بعد') : ''}`;
+}
+
+/* ================= المقاولون ================= */
+function ctxStats(k) {
+  const tx = db.contractorTx.filter(t => t.contractorId === k.id);
+  const by = ty => sumM(tx.filter(t => t.type === ty), 'amount');
+  const costs = db.projectCosts.filter(c => (c.supplier || '').trim() === k.name.trim());
+  return { tx, received: by('received'), paid: by('paid'), due: by('due'), costs, spent: sumM(costs, 'amount') };
+}
+function vContractors() {
+  $('#title').textContent = 'المقاولون';
+  return (db.contractors.map(k => { const s = ctxStats(k); return item(`openDetail('contractor','${k.id}')`, esc(k.name), `مُسلّم له ${fmt(s.received)} · دُفع له ${fmt(s.paid)}`, s.due ? `<span class="warn">${fmt(s.due)}</span>` : ''); }).join('') || empty('لا يوجد مقاولون'))
+    + `<button class="fab" onclick="openForm('contractors')">+</button>`;
+}
+function vContractor(id) {
+  const k = byId('contractors', id); if (!k) { setTimeout(goBack, 0); return ''; }
+  $('#title').textContent = k.name;
+  const s = ctxStats(k);
+  const lab = { received: 'سُلّم له', paid: 'دُفع له', due: 'مستحق له' }, cl = { received: '', paid: 'neg', due: 'warn' };
+  return `<div class="card">${k.phone ? row('الهاتف', `<a href="tel:${esc(k.phone)}">${esc(k.phone)}</a>`) : ''}
+    ${row('مبالغ سُلّمت له لصالح المشاريع', money(s.received))}${row('رواتب ودفعات له', money(s.paid), 'neg')}
+    ${row('مستحقات له لم تُدفع', money(s.due), s.due ? 'warn' : '')}${row('مصروفات مسجّلة باسمه في المشاريع', money(s.spent))}
+    ${k.notes ? `<div class="s" style="color:var(--mut);font-size:13px;margin-top:6px;line-height:1.7">${esc(k.notes)}</div>` : ''}
+    <div class="btns"><button class="btn" onclick="openForm('contractorTx',null,{contractorId:'${id}'})">+ حركة</button><button class="btn" onclick="shareStatement('contractor','${id}')">📤 مشاركة كشف الحساب</button><button class="btn sec sm" onclick="${edit('contractors', id)}">✏️ تعديل</button></div></div>
+    <div class="sec-title">الحركات (${s.tx.length})</div>
+    ${s.tx.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).map(t => item(edit('contractorTx', t.id), lab[t.type] + (t.projectId ? ' · ' + esc(byId('projects', t.projectId)?.name || '') : ''), (t.date || '—') + (t.notes ? ' · ' + esc(t.notes) : ''), `<span class="${cl[t.type]}">${fmt(mv(t, 'amount'))}</span>${origNote(t, 'amount')}`)).join('') || empty('لا توجد حركات')}
+    ${s.costs.length ? `<div class="sec-title">مصروفات المشاريع باسمه (${s.costs.length})</div>` + s.costs.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).map(c => item(edit('projectCosts', c.id), esc(byId('projects', c.projectId)?.name || '') + ' · ' + esc(c.notes || c.category || ''), c.date || '—', `<span class="neg">${fmt(mv(c, 'amount'))}</span>${origNote(c, 'amount')}`)).join('') : ''}`;
+}
+
+/* ================= كشف الحساب للمشاركة ================= */
+function statementHtml(kind, id) {
+  const rec = byId(kind === 'customer' ? 'customers' : 'contractors', id);
+  const amt = (r, k) => `${fmt(mv(r, k, r.cur || 'KWD'), r.cur || 'KWD')} ${CUR[r.cur || 'KWD'].s}`;
+  const tbl = (title, rows, cls) => rows.length ? `<h3>${title}</h3><table><tr><th>التاريخ</th><th>البيان</th><th>المبلغ</th></tr>${rows.map(r => `<tr><td>${esc(r[0] || '—')}</td><td>${esc(r[1])}</td><td class="n ${cls}">${r[2]}</td></tr>`).join('')}</table>` : '';
+  let body = '', sum = '';
+  if (kind === 'customer') {
+    const b = custBalance(id);
+    sum = `<div class="sum"><div><small>إجمالي العقود</small><b>${money(b.total)}</b></div><div><small>المدفوع</small><b class="pos">${money(b.paid)}</b></div><div><small>المتبقي</small><b class="warn">${money(b.rem)}</b></div></div>`;
+    body = b.projs.map(p => {
+      const st = projStats(p);
+      const rs = db.receipts.filter(r => r.ref === 'p:' + p.id).sort((x, y) => (x.date || '').localeCompare(y.date || ''));
+      return `<section><h2>${esc(p.name)}</h2><p>قيمة العقد: <b>${amt(p, 'contractValue')}</b> · المدفوع: <b>${money(st.paid)}</b> · المتبقي: <b>${money(st.remaining)}</b></p>${p.notes ? `<p class="m">${esc(p.notes)}</p>` : ''}
+        ${tbl('الدفعات', rs.map(r => [r.date, r.notes || 'دفعة', amt(r, 'amount')]), 'pos')}
+        ${tbl('المصروفات على المشروع', st.costs.slice().sort((x, y) => (x.date || '').localeCompare(y.date || '')).map(c => [c.date, c.notes || c.category, amt(c, 'amount')]), 'neg')}</section>`;
+    }).join('') + b.sales.map(s => `<section><h2>${esc(landLabel(byId('lands', s.landId)))}</h2><p>سعر البيع: <b>${amt(s, 'price')}</b> · المدفوع: <b>${money(paidFor('s:' + s.id))}</b></p>${tbl('الدفعات', db.receipts.filter(r => r.ref === 's:' + s.id).map(r => [r.date, r.notes || 'دفعة', amt(r, 'amount')]), 'pos')}</section>`).join('');
+  } else {
+    const s = ctxStats(rec), lab = { received: 'سُلّم له', paid: 'دُفع له', due: 'مستحق له' };
+    sum = `<div class="sum"><div><small>سُلّم له للمشاريع</small><b>${money(s.received)}</b></div><div><small>رواتب ودفعات له</small><b>${money(s.paid)}</b></div><div><small>مستحق له</small><b class="warn">${money(s.due)}</b></div></div>`;
+    body = `<section>${tbl('الحركات', s.tx.slice().sort((a, b) => (a.date || '').localeCompare(b.date || '')).map(t => [t.date, lab[t.type] + (t.projectId ? ' · ' + (byId('projects', t.projectId)?.name || '') : '') + (t.notes ? ' — ' + t.notes : ''), amt(t, 'amount')]), '')}
+      ${tbl('مصروفات المشاريع باسمه', s.costs.map(c => [c.date, (byId('projects', c.projectId)?.name || '') + ' — ' + (c.notes || c.category || ''), amt(c, 'amount')]), 'neg')}</section>`;
+  }
+  return `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كشف حساب — ${esc(rec.name)}</title>
+<style>body{font-family:system-ui,Tahoma,sans-serif;margin:0;background:#f3f5f4;color:#1d2421}header{background:#0f5132;color:#fff;padding:18px 16px}header h1{margin:0;font-size:22px}header p{margin:4px 0 0;opacity:.8;font-size:13px}main{max-width:760px;margin:auto;padding:12px}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sum div{background:#fff;border:1px solid #e3e7e5;border-radius:12px;padding:10px}.sum small{color:#6b7570;display:block;font-size:12px}.sum b{direction:ltr;display:block;text-align:right}
+section{background:#fff;border:1px solid #e3e7e5;border-radius:14px;padding:12px;margin-top:12px}h2{font-size:17px;margin:0 0 6px}h3{font-size:14px;color:#6b7570;margin:14px 0 6px}p{font-size:14px;margin:4px 0}.m{color:#6b7570;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:start;color:#6b7570;font-weight:500;border-bottom:2px solid #1d2421;padding:6px 4px}td{border-bottom:1px solid #e3e7e5;padding:6px 4px;vertical-align:top}td.n{text-align:left;direction:ltr;white-space:nowrap}.pos{color:#198754}.neg{color:#c0392b}.warn{color:#b7791f}</style></head>
+<body><header><h1>كشف حساب: ${esc(rec.name)}</h1><p>بتاريخ ${today()} · المجاميع بعملة ${CUR[dc].n}، وكل قيد بعملته الأصلية</p></header><main>${sum}${body || '<p>لا توجد قيود.</p>'}</main></body></html>`;
+}
+async function shareStatement(kind, id) {
+  const rec = byId(kind === 'customer' ? 'customers' : 'contractors', id); if (!rec) return;
+  const name = `كشف-حساب-${rec.name.replace(/\s+/g, '-')}-${today()}.html`;
+  const file = new File([statementHtml(kind, id)], name, { type: 'text/html' });
+  try {
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: 'كشف حساب ' + rec.name }); return; }
+  } catch (e) { if (e.name === 'AbortError') return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = name; a.click();
+}
+
+/* ================= إضافة بيانات الكشوفات ================= */
+const SEED_V = 'kashf-2022-2024';
+async function importSeed() {
+  let data;
+  try { data = await (await fetch('seed-kashf.json', { cache: 'no-store' })).json(); }
+  catch (e) { alert('تعذّر تحميل ملف الكشوفات — تأكد من الاتصال بالإنترنت.'); return; }
+  const done = (db.meta.seeds || []).includes(SEED_V);
+  if (!confirm(done ? 'سبق إضافة الكشوفات. سيُضاف فقط ما ليس موجوداً. متابعة؟' : `سيتم إضافة ${data.records.length} قيد من كشوفات 2022–2024 إلى بياناتك الحالية. متابعة؟`)) return;
+  const have = new Set(TABLES.flatMap(t => db[t].map(r => r.seedKey || '')));
+  let added = 0, fetched = 0;
+  for (const [i, src] of data.records.entries()) {
+    const key = SEED_V + ':' + (src.id || i);
+    if (have.has(key) || (src.id && byId(src.t, src.id))) continue;
+    const t = src.t, rec = Object.assign({}, src); delete rec.t;
+    rec.id = rec.id || uid(); rec.seedKey = key;
+    const mf = S[t].fields.filter(f => f.t === 'money');
+    if (mf.length) {
+      let fx = rec.fx;
+      if (!fx && rec.date && !ratesOffline) { $('#title').textContent = `جارٍ الإضافة… ${i + 1}/${data.records.length}`; const r = await fetchRates(rec.date); if (r) { fx = { KWD: r.KWD, TRY: r.TRY, src: r.src }; fetched++; } }
+      fx = fx || { KWD: db.meta.fx.KWD, TRY: db.meta.fx.TRY, src: 'السعر الحالي' };
+      const cur = rec.cur || 'KWD';
+      for (const f of mf) {
+        const v = num(rec[f.k]);
+        const kw = cur === 'KWD' ? v : (rec[f.k + '_KWD'] != null ? num(rec[f.k + '_KWD']) : conv(v, cur, 'KWD', fx));
+        const set = { KWD: kw, USD: rec[f.k + '_USD'] != null ? num(rec[f.k + '_USD']) : conv(v, cur, 'USD', fx), TRY: rec[f.k + '_TRY'] != null ? num(rec[f.k + '_TRY']) : conv(v, cur, 'TRY', fx) };
+        set[cur] = v;
+        rec[f.k] = set.KWD; rec[f.k + '_USD'] = set.USD; rec[f.k + '_TRY'] = set.TRY;
+      }
+      rec.cur = cur; rec.fx = fx;
+    }
+    db[t].push(rec); added++;
+  }
+  db.meta.seeds = [...new Set([...(db.meta.seeds || []), SEED_V])];
+  save(); render();
+  alert(added ? `تمت إضافة ${added} قيد ✅${fetched ? `\nجُلب سعر الصرف التاريخي لـ ${fetched} قيد` : ''}\n\nالبنود المعلّمة «يحتاج تأكيد» راجعها من صفحة صاحبها.` : 'كل بيانات الكشوفات موجودة مسبقاً.');
 }
 
 function vMore() {
   const counts = TABLES.map(t => `${S[t].sheet}: ${db[t].length}`).join(' · ');
   const fx = db.meta.fx;
-  return `<div class="btns"><button class="btn sec" onclick="openDetail('customers')">👥 العملاء (${db.customers.length})</button></div>
+  return `<div class="btns"><button class="btn sec" onclick="openDetail('customers')">👥 العملاء (${db.customers.length})</button><button class="btn sec" onclick="openDetail('contractors')">👷 المقاولون (${db.contractors.length})</button></div>
+  <div class="card"><h3>📥 كشوفات 2022–2024</h3><p class="s" style="color:var(--mut);font-size:13px;margin:0">يضيف حسابات سعد الشمري، خديجة، عبدالله الكندري، جاسم الكندري، خالد الفيلكاوي، والمقاول عبدالقادر، ومصروفات دفتر مزيد — من ملفي الكشوفات. يُضاف مرة واحدة ولا يمسّ بياناتك الحالية.</p>
+    <div class="btns"><button class="btn" onclick="importSeed()">${(db.meta.seeds || []).includes(SEED_V) ? '✅ تمت إضافتها — إعادة الفحص' : '⬇️ إضافة بيانات الكشوفات'}</button></div></div>
   <div class="card"><h3>💱 العملات وأسعار الصرف</h3>
     <label>عملة العرض في التقارير</label>
     <div class="chips">${CURS.map(c => `<button class="chip ${dc === c ? 'on' : ''}" onclick="setDc('${c}')">${CUR[c].n} ${CUR[c].s}</button>`).join('')}</div>
@@ -629,7 +766,7 @@ const parseCur = v => {
   return '';
 };
 const blankCell = v => v == null || String(v).trim() === '';
-const IMPORT_ORDER = ['lands', 'customers', 'partners', 'sales', 'projects', 'receipts', 'projectCosts', 'expenses', 'partnerTx'];
+const IMPORT_ORDER = ['lands', 'customers', 'partners', 'contractors', 'sales', 'projects', 'receipts', 'projectCosts', 'expenses', 'partnerTx', 'contractorTx'];
 $('#fileXlsx').addEventListener('change', async e => {
   const file = e.target.files[0]; e.target.value = ''; if (!file) return;
   try {
