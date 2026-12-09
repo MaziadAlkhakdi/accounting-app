@@ -83,7 +83,7 @@ const refLabel = ref => {
 
 /* ================= تعريف الجداول ================= */
 const CAT_COST = ['مواد بناء', 'عمالة', 'مقاول باطن', 'معدات', 'تصاريح ورسوم', 'تصميم وإشراف', 'أخرى'];
-const CAT_EXP = ['رواتب', 'محاسبة وضرائب', 'مزارع', 'معدات وسيارات', 'إيجار', 'كهرباء وماء', 'مواصلات ووقود', 'تسويق', 'رسوم حكومية', 'صيانة', 'ضيافة', 'أخرى'];
+const CAT_EXP = ['رواتب', 'محاسبة وضرائب', 'مزارع', 'مصاريف الأراضي', 'معدات وسيارات', 'إيجار', 'كهرباء وماء', 'مواصلات ووقود', 'تسويق', 'رسوم حكومية', 'صيانة', 'ضيافة', 'أخرى'];
 const PAY_METHODS = ['نقدي', 'تحويل بنكي', 'شيك', 'كي نت'];
 const CUST_KINDS = ['صاحب بيت', 'صاحب أرض', 'مشتري أرض', 'أخرى'];
 const CTX_TYPES = [{ v: 'received', l: 'مبلغ سُلّم له لصالح مشروع' }, { v: 'paid', l: 'راتب / دفعة له' }, { v: 'due', l: 'مستحق له (لم يُدفع)' }];
@@ -126,7 +126,7 @@ const S = {
   expenses: { title: 'مصروف عام', sheet: 'المصاريف العامة', fields: [
     { k: 'date', l: 'التاريخ', t: 'date', req: 1 },
     { k: 'category', l: 'البند', t: 'select', req: 1, opts: CAT_EXP },
-    { k: 'amount', l: 'المبلغ', t: 'money', req: 1 }, F_NOTES] },
+    { k: 'amount', l: 'المبلغ', t: 'money', req: 1 }, { k: 'paidBy', l: 'صرفه (اختياري)' }, F_NOTES] },
   partners: { title: 'شريك', sheet: 'الشركاء', fields: [
     { k: 'name', l: 'اسم الشريك', req: 1 }, { k: 'share', l: 'نسبة الملكية %', t: 'number', req: 1 },
     { k: 'phone', l: 'الهاتف' }, F_NOTES] },
@@ -438,7 +438,8 @@ function ctxStats(k) {
   const tx = db.contractorTx.filter(t => t.contractorId === k.id);
   const by = ty => sumM(tx.filter(t => t.type === ty), 'amount');
   const costs = db.projectCosts.filter(c => (c.supplier || '').trim() === k.name.trim());
-  return { tx, received: by('received'), paid: by('paid'), due: by('due'), costs, spent: sumM(costs, 'amount') };
+  const exps = db.expenses.filter(e => (e.paidBy || '').trim() === k.name.trim());
+  return { tx, received: by('received'), paid: by('paid'), due: by('due'), costs, spent: sumM(costs, 'amount'), exps, expSpent: sumM(exps, 'amount') };
 }
 function vContractors() {
   $('#title').textContent = 'المقاولون';
@@ -452,14 +453,23 @@ function vContractor(id) {
   const lab = { received: 'سُلّم له', paid: 'دُفع له', due: 'مستحق له' }, cl = { received: '', paid: 'neg', due: 'warn' };
   return `<div class="card">${k.phone ? row('الهاتف', `<a href="tel:${esc(k.phone)}">${esc(k.phone)}</a>`) : ''}
     ${row('مبالغ سُلّمت له لصالح المشاريع', money(s.received))}${row('رواتب ودفعات له', money(s.paid), 'neg')}
-    ${row('مستحقات له لم تُدفع', money(s.due), s.due ? 'warn' : '')}${row('مصروفات مسجّلة باسمه في المشاريع', money(s.spent))}
+    ${row('مستحقات له لم تُدفع', money(s.due), s.due ? 'warn' : '')}${row('مصروفات مسجّلة باسمه في المشاريع', money(s.spent))}${row('مصروفات عامة وأراضٍ صرفها', money(s.expSpent))}
     ${k.notes ? `<div class="s" style="color:var(--mut);font-size:13px;margin-top:6px;line-height:1.7">${esc(k.notes)}</div>` : ''}
     <div class="btns"><button class="btn" onclick="openForm('contractorTx',null,{contractorId:'${id}'})">+ حركة</button><button class="btn" onclick="shareStatement('contractor','${id}')">📤 مشاركة كشف الحساب</button><button class="btn sec sm" onclick="${edit('contractors', id)}">✏️ تعديل</button></div></div>
     <div class="sec-title">الحركات (${s.tx.length})</div>
     ${s.tx.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).map(t => item(edit('contractorTx', t.id), lab[t.type] + (t.projectId ? ' · ' + esc(byId('projects', t.projectId)?.name || '') : ''), (t.date || '—') + (t.notes ? ' · ' + esc(t.notes) : ''), `<span class="${cl[t.type]}">${fmt(mv(t, 'amount'))}</span>${origNote(t, 'amount')}`)).join('') || empty('لا توجد حركات')}
-    ${s.costs.length ? `<div class="sec-title">مصروفات المشاريع باسمه (${s.costs.length})</div>` + s.costs.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).map(c => item(edit('projectCosts', c.id), esc(byId('projects', c.projectId)?.name || '') + ' · ' + esc(c.notes || c.category || ''), c.date || '—', `<span class="neg">${fmt(mv(c, 'amount'))}</span>${origNote(c, 'amount')}`)).join('') : ''}`;
+    ${byGroup(s.costs, c => byId('projects', c.projectId)?.name || 'بدون مشروع', 'مصروفات المشاريع باسمه')}
+    ${byGroup(s.exps, e => e.category || 'أخرى', 'مصروفات عامة وأراضٍ صرفها')}
+    ${'' ? `<div class="sec-title">مصروفات المشاريع باسمه (${s.costs.length})</div>` + s.costs.slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')).map(c => item(edit('projectCosts', c.id), esc(byId('projects', c.projectId)?.name || '') + ' · ' + esc(c.notes || c.category || ''), c.date || '—', `<span class="neg">${fmt(mv(c, 'amount'))}</span>${origNote(c, 'amount')}`)).join('') : ''}`;
 }
 
+function byGroup(list, keyFn, title) {
+  if (!list.length) return '';
+  const g = {}; list.forEach(r => (g[keyFn(r)] = g[keyFn(r)] || []).push(r));
+  return `<div class="sec-title">${title} (${list.length})</div>` + Object.entries(g).sort((a, b) => sumM(b[1], 'amount') - sumM(a[1], 'amount')).map(([k, rs]) =>
+    `<div class="card"><details><summary style="cursor:pointer;display:flex;justify-content:space-between;gap:8px"><b>${esc(k)} (${rs.length})</b><span class="neg amt">${money(sumM(rs, 'amount'))}</span></summary>
+    ${rs.slice().sort((a, b) => (a.date || '').localeCompare(b.date || '')).map(r => row((r.date || '—') + ' · ' + esc(r.notes || r.category || ''), `<span class="neg">${fmt(mv(r, 'amount'))}</span>${origNote(r, 'amount')}`)).join('')}</details></div>`).join('');
+}
 /* ================= كشف الحساب للمشاركة ================= */
 function statementHtml(kind, id) {
   const rec = byId(kind === 'customer' ? 'customers' : 'contractors', id);
@@ -478,9 +488,10 @@ function statementHtml(kind, id) {
     }).join('') + b.sales.map(s => `<section><h2>${esc(landLabel(byId('lands', s.landId)))}</h2><p>سعر البيع: <b>${amt(s, 'price')}</b> · المدفوع: <b>${money(paidFor('s:' + s.id))}</b></p>${tbl('الدفعات', db.receipts.filter(r => r.ref === 's:' + s.id).map(r => [r.date, r.notes || 'دفعة', amt(r, 'amount')]), 'pos')}</section>`).join('');
   } else {
     const s = ctxStats(rec), lab = { received: 'سُلّم له', paid: 'دُفع له', due: 'مستحق له' };
-    sum = `<div class="sum"><div><small>سُلّم له للمشاريع</small><b>${money(s.received)}</b></div><div><small>رواتب ودفعات له</small><b>${money(s.paid)}</b></div><div><small>مستحق له</small><b class="warn">${money(s.due)}</b></div></div>`;
+    sum = `<div class="sum"><div><small>سُلّم له للمشاريع</small><b>${money(s.received)}</b></div><div><small>رواتب ودفعات له</small><b>${money(s.paid)}</b></div><div><small>مستحق له</small><b class="warn">${money(s.due)}</b></div><div><small>صرفه على المشاريع</small><b>${money(s.spent)}</b></div><div><small>صرفه عامة وأراضٍ</small><b>${money(s.expSpent)}</b></div></div>`;
     body = `<section>${tbl('الحركات', s.tx.slice().sort((a, b) => (a.date || '').localeCompare(b.date || '')).map(t => [t.date, lab[t.type] + (t.projectId ? ' · ' + (byId('projects', t.projectId)?.name || '') : '') + (t.notes ? ' — ' + t.notes : ''), amt(t, 'amount')]), '')}
-      ${tbl('مصروفات المشاريع باسمه', s.costs.map(c => [c.date, (byId('projects', c.projectId)?.name || '') + ' — ' + (c.notes || c.category || ''), amt(c, 'amount')]), 'neg')}</section>`;
+      ${tbl('مصروفات المشاريع باسمه', s.costs.slice().sort((a, b) => (a.date || '').localeCompare(b.date || '')).map(c => [c.date, (byId('projects', c.projectId)?.name || '') + ' — ' + (c.notes || c.category || ''), amt(c, 'amount')]), 'neg')}
+      ${tbl('مصروفات عامة وأراضٍ صرفها', s.exps.slice().sort((a, b) => (a.date || '').localeCompare(b.date || '')).map(e => [e.date, (e.category || '') + ' — ' + (e.notes || ''), amt(e, 'amount')]), 'neg')}</section>`;
   }
   return `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كشف حساب — ${esc(rec.name)}</title>
 <style>body{font-family:system-ui,Tahoma,sans-serif;margin:0;background:#f3f5f4;color:#1d2421}header{background:#0f5132;color:#fff;padding:18px 16px}header h1{margin:0;font-size:22px}header p{margin:4px 0 0;opacity:.8;font-size:13px}main{max-width:760px;margin:auto;padding:12px}
@@ -502,10 +513,12 @@ async function shareStatement(kind, id) {
 /* ================= إضافة بيانات الكشوفات ================= */
 const SEEDS = [
   { v: 'kashf-2022-2024', f: 'seed-kashf.json', t: 'كشوفات 2022–2024', d: 'حسابات بيتي سعد الشمري وخديجة، عبدالله الكندري، جاسم الكندري، خالد الفيلكاوي، المقاول عبدالقادر، ومصروفات دفتر مزيد.' },
-  { v: 'daftar-2013-2022', f: 'seed-daftar.json', t: 'دفتر الحسابات 2013–2022', d: 'مشاريع الشاليهات وقطعها ومشتريها ودفعاتهم، التسوير والزراعة، حصص مزرعة الجوز، الأراضي غير المبيعة، المعدات، ومصروفات 2021.' }];
+  { v: 'daftar-2013-2022', f: 'seed-daftar.json', t: 'دفتر الحسابات 2013–2022', d: 'مشاريع الشاليهات وقطعها ومشتريها ودفعاتهم، التسوير والزراعة، حصص مزرعة الجوز، الأراضي غير المبيعة، المعدات، ومصروفات 2021.' },
+  { v: 'abdulqader-2022-2023', f: 'seed-abdulqader.json', t: 'حسابات عبدالقادر 2022–2023', d: 'دفتر عبدالقادر بنداً بنداً: مصروفات بناء بيتي سعد وخديجة، مصروفات الأراضي والمزارع، المصروفات العامة للشركة، وراتبه كمدير. يحلّ محل بنود العجز المختصرة وقائمة الرواتب من كشوفات 2022–2024 حتى لا تتكرر. أضف كشوفات 2022–2024 قبله.' }];
 const SEED_V = SEEDS[0].v;
 async function importSeed(v = SEED_V) {
   const sd = SEEDS.find(x => x.v === v); let data;
+  if (v === 'abdulqader-2022-2023' && !(db.meta.seeds || []).includes(SEED_V)) { alert('أضف «كشوفات 2022–2024» أولاً، ثم حسابات عبدالقادر.'); return; }
   try { data = await (await fetch(sd.f, { cache: 'no-store' })).json(); }
   catch (e) { alert('تعذّر تحميل ملف الكشوفات — تأكد من الاتصال بالإنترنت.'); return; }
   const done = (db.meta.seeds || []).includes(v);
@@ -514,6 +527,11 @@ async function importSeed(v = SEED_V) {
   let added = 0, fetched = 0;
   for (const [i, src] of data.records.entries()) {
     const key = v + ':' + (src.id || i);
+    if (src._delete) {
+      const pk = (db.meta.patches = db.meta.patches || []), dk = v + ':del:' + src._delete;
+      if (!pk.includes(dk)) { for (const t of TABLES) { const n = db[t].length; db[t] = db[t].filter(r => r.seedKey !== src._delete); if (db[t].length < n) added++; } pk.push(dk); }
+      continue;
+    }
     if (src._update) {
       const ex = byId(src.t, src.id), pk = (db.meta.patches = db.meta.patches || []);
       if (ex && !pk.includes(key)) { Object.assign(ex, src._update); pk.push(key); added++; }
