@@ -1,0 +1,7208 @@
+{
+"version": "abdulqader-2022-2023",
+"records": [
+{
+"_delete": "kashf-2022-2024:24"
+},
+{
+"_delete": "kashf-2022-2024:25"
+},
+{
+"_delete": "kashf-2022-2024:26"
+},
+{
+"_delete": "kashf-2022-2024:27"
+},
+{
+"_delete": "kashf-2022-2024:28"
+},
+{
+"_delete": "kashf-2022-2024:29"
+},
+{
+"_delete": "kashf-2022-2024:30"
+},
+{
+"_delete": "kashf-2022-2024:31"
+},
+{
+"_delete": "kashf-2022-2024:32"
+},
+{
+"_delete": "kashf-2022-2024:33"
+},
+{
+"_delete": "kashf-2022-2024:34"
+},
+{
+"_delete": "kashf-2022-2024:35"
+},
+{
+"_delete": "kashf-2022-2024:36"
+},
+{
+"_delete": "kashf-2022-2024:37"
+},
+{
+"_delete": "kashf-2022-2024:38"
+},
+{
+"_delete": "kashf-2022-2024:39"
+},
+{
+"_delete": "kashf-2022-2024:40"
+},
+{
+"_delete": "kashf-2022-2024:41"
+},
+{
+"_delete": "kashf-2022-2024:42"
+},
+{
+"_delete": "kashf-2022-2024:43"
+},
+{
+"_delete": "kashf-2022-2024:44"
+},
+{
+"_delete": "kashf-2022-2024:45"
+},
+{
+"_delete": "kashf-2022-2024:46"
+},
+{
+"_delete": "kashf-2022-2024:47"
+},
+{
+"_delete": "kashf-2022-2024:48"
+},
+{
+"_delete": "kashf-2022-2024:49"
+},
+{
+"_delete": "kashf-2022-2024:50"
+},
+{
+"_delete": "kashf-2022-2024:51"
+},
+{
+"_delete": "kashf-2022-2024:52"
+},
+{
+"_delete": "kashf-2022-2024:53"
+},
+{
+"_delete": "kashf-2022-2024:54"
+},
+{
+"_delete": "kashf-2022-2024:55"
+},
+{
+"_delete": "kashf-2022-2024:56"
+},
+{
+"_delete": "kashf-2022-2024:57"
+},
+{
+"_delete": "kashf-2022-2024:58"
+},
+{
+"_delete": "kashf-2022-2024:59"
+},
+{
+"_delete": "kashf-2022-2024:60"
+},
+{
+"_delete": "kashf-2022-2024:61"
+},
+{
+"_delete": "kashf-2022-2024:62"
+},
+{
+"_delete": "kashf-2022-2024:63"
+},
+{
+"_delete": "kashf-2022-2024:77"
+},
+{
+"_delete": "kashf-2022-2024:78"
+},
+{
+"_delete": "kashf-2022-2024:79"
+},
+{
+"_delete": "kashf-2022-2024:80"
+},
+{
+"_delete": "kashf-2022-2024:81"
+},
+{
+"_delete": "kashf-2022-2024:82"
+},
+{
+"_delete": "kashf-2022-2024:83"
+},
+{
+"_delete": "kashf-2022-2024:84"
+},
+{
+"_delete": "kashf-2022-2024:85"
+},
+{
+"_delete": "kashf-2022-2024:86"
+},
+{
+"_delete": "kashf-2022-2024:99"
+},
+{
+"_delete": "kashf-2022-2024:100"
+},
+{
+"_delete": "kashf-2022-2024:101"
+},
+{
+"_delete": "kashf-2022-2024:102"
+},
+{
+"_delete": "kashf-2022-2024:103"
+},
+{
+"_delete": "kashf-2022-2024:104"
+},
+{
+"_delete": "kashf-2022-2024:105"
+},
+{
+"_delete": "kashf-2022-2024:106"
+},
+{
+"_delete": "kashf-2022-2024:107"
+},
+{
+"_delete": "kashf-2022-2024:108"
+},
+{
+"_delete": "kashf-2022-2024:109"
+},
+{
+"_delete": "kashf-2022-2024:110"
+},
+{
+"t": "projectCosts",
+"date": "2022-05-25",
+"projectId": "p_khadija",
+"category": "تصاريح ورسوم",
+"amount": 4394.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 16.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "شراء 10 طن حديد مع رسوم التحويل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-03",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 10000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "دفعة أولى من حساب الكهربائي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-03",
+"projectId": "p_khadija",
+"category": "تصاريح ورسوم",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "كود الأرض – الخارطجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-03",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 10000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور الكبجة – حفر أساس المنزل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-06",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 1610.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور وقود وسلك ومسامير (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-14",
+"projectId": "p_khadija",
+"category": "معدات",
+"amount": 1250.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "وقود السيارة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-15",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 20000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الدفعة الأولى للكهربائي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-15",
+"projectId": "p_khadija",
+"category": "تصاريح ورسوم",
+"amount": 44.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رسوم تحويل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-15",
+"projectId": "p_khadija",
+"category": "معدات",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "وقود سيارة وأغراض من تونا ماركت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-15",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 4650.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بواري الماء وأسلاك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-15",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 405.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "قنينة غاز ورأس تسخين للعازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-16",
+"projectId": "p_khadija",
+"category": "تصاريح ورسوم",
+"amount": 78.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "استنساخ البروجات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-16",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 19250.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "طبقة النظافة 18 متر خرسانة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-06-24",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 58040.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "58 متر خرسانة أرضية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-19",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 30000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تحويل فلوس الصحيات وأسطى القالب (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-19",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 34400.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "30 متر خرسانة البردة دوار (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-25",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 650.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سلك وبوري مياه وصوندة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-26",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 2400.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور نقل المولد والشانتي شيف لشهرين (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-29",
+"projectId": "p_khadija",
+"category": "تصاريح ورسوم",
+"amount": 9755.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "ضريبة البناء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-29",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 15000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد الدفعة الثانية – أمير أسطى (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-29",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 38605.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "34 متر خرسانة الطبلة الأولى للقبو (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-30",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 8900.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "7 متر خرسانة عواميد الدور الأول (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-09",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 41800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "38 متر خرسانة السقف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-14",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 6064.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حجر صاروخ وعوازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-17",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 3500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور أسطى العزل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-18",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 2500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حفريات حول البناء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-18",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 1500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حصو للعزل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-19",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 8900.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "باقي حساب السمنت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-24",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 4470.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رمل البناء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-28",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 550.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "10 أكياس كريج – تونا ماركت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-28",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عمال تفريغ طابوق (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-28",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 30.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مصغرة بوري (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-29",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 17500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد دفعة الكهربائي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-31",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 8500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حفريات – أجور دفن أطراف البيت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-31",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 65041.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور أمير أسطى – البناء العظم (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-31",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى عزل الفلين (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-02",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور طلب بروجة الكهرباء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-08",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 22000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد أشرف يلماز – طابوق وسمنت وعوازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-09",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 40000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الدفعة الأولى شبابيك ومرمر الشبابيك والبالكون (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-12",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 20000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة المطبخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-15",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 250.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "نواعم من تونا ماركت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-15",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "يوميات عمال الرمل والسمنت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-19",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 5900.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مواد تشطيب – تونا ماركت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-26",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 17750.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مواد تغليف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-26",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 15000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الدفعة الأولى – أسطى التغليف الخارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-27",
+"projectId": "p_khadija",
+"category": "معدات",
+"amount": 400.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-27",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 769.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "طلاء أساس (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-27",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 13002.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "لامينات أرضية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-28",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 17002.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الدفعة الثانية من أجرة المطبخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-28",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 7198.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "جاكوزي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-29",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 20265.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سيراميك أرضية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-29",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 130.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "كولا للعمال وبانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-29",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 16004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الخارجي مع التحويل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-30",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 66041.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "خشب سقف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-01",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 750.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-01",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 1350.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مسامير السقف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-03",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 15003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الداخلي مع التحويل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-03",
+"projectId": "p_khadija",
+"category": "معدات",
+"amount": 300.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-04",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 6004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مراحيض (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-04",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "شانتي شيف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-04",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 3998.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مغسلة حمام (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-05",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 6836.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبغ وألجي ومداخن (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-06",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 589.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "طابوق المداخن الخارجية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-06",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 7004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بواري تصريف مياه الأمطار (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-06",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 9505.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مرمر الدرج (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-07",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 1035.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "براغي ولاصق أوندلين للسطح (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-07",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 15004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور التغليف الخارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-08",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "لوازم بواري الأمطار (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-08",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 197.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "وصلات للبواري (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-09",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 1125.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سمنت أبيض (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-10",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 3443.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سمنت أرضية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-10",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 11253.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سيراميك حمامات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-10",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 20305.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة الأبواب الخارجية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-11",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 945.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "لاصق أوندلين (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-11",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 6000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أوندلين (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-13",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 5005.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الخارجي – الدفعة الأخيرة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-13",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 1755.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سيليكون وصبغ القبو (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-14",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 5003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور عمل المرمر (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-15",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 906.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبغ سقف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-17",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 2845.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سمنت ورمل الأرضية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-17",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 20507.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حساب الشبابيك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-17",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى الألجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-19",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 10003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة الشومينة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-22",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 5690.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أصباغ وديكورات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-22",
+"projectId": "p_khadija",
+"category": "معدات",
+"amount": 199.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-24",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 5003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حساب الشومينة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-25",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى السيراميك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-26",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 12000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-02",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 7004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى السيراميك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-05",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 519.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "قواعد مصابيح (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-09",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 6000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حفريات المجاري (خارج الحسبة) (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-10",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 10000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور عمل الكهرباء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-10",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 10000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الأبواب الخارجية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-10",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 30000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "المطبخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-10",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 4000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سقوف الحمامات مع العمل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-11",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 6000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبات مجاري (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-17",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 1504.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور مواد سقوف إضافية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-19",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 275.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "نقل اللامينات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-19",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى اللامينات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-21",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 1150.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "قطع لامينات إضافية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-28",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 3960.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حجر الشومينة مواد مع العمل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-28",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 4730.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سيكورتا العمال (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-10",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد المطبخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-21",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد الأبواب (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-05",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 260.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رولات صبغ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-05",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 2500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبغ البيت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-28",
+"projectId": "p_khadija",
+"category": "تصاريح ورسوم",
+"amount": 19490.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سيكورتا البيت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-17",
+"projectId": "p_khadija",
+"category": "مواد بناء",
+"amount": 2078.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حنفية فوق الطباخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-18",
+"projectId": "p_khadija",
+"category": "عمالة",
+"amount": 3500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "معاملة الإسكان (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-01",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 382500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "شراء 25 طن حديد للبناء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-18",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 7000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الحفريات الأولى – رحمي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-25",
+"projectId": "p_saad",
+"category": "تصاريح ورسوم",
+"amount": 2500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الخارطجي – قياسات وتحديد نقاط البناء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-25",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجرة الشانتي شيف لشهرين (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-07-29",
+"projectId": "p_saad",
+"category": "تصاريح ورسوم",
+"amount": 165.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "استنساخ البروجات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-12",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 27600.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "طبقة النظافة 24 متر مع أجرة المضخة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-12",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 8500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رحمي – تسديد الحفريات الثانية وأجور الكبجة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-12",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 7000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مسامير وأسلاك بناء وعازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-15",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 2820.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حصو للعزل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-15",
+"projectId": "p_saad",
+"category": "تصاريح ورسوم",
+"amount": 99061.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبة البيت مع رسوم التحويل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-20",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 325.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بواري بلاستك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-23",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 330.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حنفيات وتقاسيم (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-24",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 119.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "توصيلات المجاري – تونا ماركت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-08-31",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 77891.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجرة خرسانة 67.5 متر (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-01",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 35003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "خشب 6 أمتار (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-02",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور طلب بروجة الكهرباء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-06",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 11506.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حصو دفن البيت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-08",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 44800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد أشرف يلماز – ديون بناء قديمة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-10",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 980.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "خشب لفة الدرج (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-10",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 186.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مسامير وأسلاك بناء وعازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-12",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 50005.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الدفعة الأولى – كهربائي وتدفئة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-15",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 121041.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد خرسانة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-16",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 10604.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور الشفل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-25",
+"projectId": "p_saad",
+"category": "تصاريح ورسوم",
+"amount": 80.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رسوم استنساخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-26",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 3589.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "طلاء عازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-27",
+"projectId": "p_saad",
+"category": "تصاريح ورسوم",
+"amount": 4842.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رسوم الكهرباء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-27",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 570.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "خشب قالب الدرج (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-27",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 650.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور عمل ونقل القالب (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-29",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "وقود أمير أسطى (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-29",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 450.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-09-30",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 330.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-03",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 54040.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور عمل أمير أسطى (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-04",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "شانتي شيف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-04",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 2970.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "وقود السيارة ومسامير وسلك حديد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-11",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 64000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "فلين سقف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-12",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 50277.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "الوجبة الثانية من خشب السقف وأكل عمال تبليط الطريق (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-14",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 4626.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حصو للعزل وبانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-17",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 7845.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "خزان ماء (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-18",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 5853.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى العزل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-19",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 31403.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "طابوق ومواد عزل وسمنت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-19",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 6844.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حديد فوق الشبابيك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-20",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 700.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبغ الحديد وأجور عمل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-20",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 750.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حدادة ونقل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-21",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 240.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "فرشة حديد ورولة وكاغد سمفرة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-24",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 13203.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "باقي دين الخرسانة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-24",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 1198.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رمل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-24",
+"projectId": "p_saad",
+"category": "تصميم وإشراف",
+"amount": 5003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مهندس متابعة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-24",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 50003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أمير أسطى – الدفعة الثانية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-26",
+"projectId": "p_saad",
+"category": "تصاريح ورسوم",
+"amount": 24510.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "ضريبة الحديد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-10-28",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عمال بواري العزل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-03",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 125.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مسامير (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-05",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 2969.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-07",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 1513.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رمل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-09",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 13000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور حفر المجاري ودفن أطراف البيت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-09",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 12000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور المطريات – تصريف مياه الأمطار (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-11",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 7000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عربون أسطى التشطيب (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-11",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 6000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبات المجاري (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-11",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 40010.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور بواري الماء والتدفئة والمجاري مع العمل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-14",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 50010.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد أمير أسطى (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-18",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أمير أسطى – الدفعة الأخيرة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-19",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-21",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 18005.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة الأبواب (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-29",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 35005.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد مواد السقف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-30",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 50004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رخام (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-03",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-05",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 750.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "من حساب أسطى التشطيب (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-06",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 50004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة الشبابيك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-09",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-11",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 630.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "دهن وبانزين المولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-11",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 3000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سحب من حساب التشطيب – يلماز أسطى (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-13",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 30004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الخارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-13",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 400.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-14",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 9500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عوازل (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-14",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 20004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الأبيض (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-15",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 4803.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد دين الخرسانة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-20",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-20",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 25005.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الأبيض (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-22",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 26404.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مواد التغليف الخارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-23",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 102540.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد دفعة الشبابيك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-23",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 2270.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عامل فتح مدخنة ومواد المطريات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-26",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 5003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الخارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-27",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 6407.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى الكارتون بير (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-27",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 24604.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد مواد التشطيب الأبيض (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2022-12-28",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد أسطى التغليف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-05",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 7005.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد أسطى التغليف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-10",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 7380.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد مواد تشطيب خارجية مع وقود السيارة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-12",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 20000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد الكهربائي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-13",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 7665.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى الديكورات الداخلية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-16",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 3620.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مواد ديكورات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-16",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 2200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التغليف الخارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-18",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 10626.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-23",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 450.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-24",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 95068.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد الشبابيك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-27",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 586.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عمال عزل الحمامات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-27",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 1200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أجور عزل الحمامات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-01-29",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 15000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أعمال طبقة السمنت العازل (شاب) (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-02",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 17554.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد الجص (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-02",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 240.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "لاصق للسقوف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-02",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 13955.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة كابين الحمامات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-02",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 35006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد مواد الطبقة الإسمنتية العازلة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-02",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 25006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى السقوف الثانوية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-02",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 85568.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "فرق الأبواب والمطبخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-03",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 873.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مسامير ومواد مدخل البيت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-03",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 4000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد باقي حساب المدخنة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-03",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 25006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "خلاطات صحيات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-06",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 35006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "سيراميك الحمامات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-06",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 15606.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "المقاعد الغربية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-09",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 10700.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة حجر الحلية الخارجية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-10",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 51067.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة أجهزة المطبخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-11",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 30004.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة الشومينة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-13",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 15000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "دفعة الشومينة الثانية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-13",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 30006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة سيراميك الصالة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-15",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 10005.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "دفعة أولى الكاميرات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-16",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 3030.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "فلين الشبابيك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-18",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 2525.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حجر الواجهة – دفعة ثانية (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-19",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 770.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-23",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 21006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد الكهربائي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-25",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 973.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مواد سيراميك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-27",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 15005.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الخارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-27",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى السيراميك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-27",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 61670.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد أجهزة المطبخ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-28",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 400.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عامل تنظيف (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-28",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-08",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 2500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى إطارات حول الشبابيك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-09",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 900.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبغ سقف البالكون (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-10",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-10",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 12906.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى التشطيب الخارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-14",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "عامل الصبغ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-14",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 17509.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة جهاز التدفئة (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-17",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تنظيف البيت (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-22",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "صبغ خارجي (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-24",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 19000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "حجر المغسلة وسيراميك الحمام (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-26",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 1750.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "وقود السيارة وبانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-27",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 25006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة الرخام (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-28",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى السيراميك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-03-28",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 5500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مغسلة الخادمة وبانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-04-03",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 12400.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "وقود السيارة وحساب أسطى السيراميك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-04-11",
+"projectId": "p_saad",
+"category": "عمالة",
+"amount": 6668.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "أسطى السيراميك مع قطعتين سيراميك (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-04-14",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 650.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-04-18",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 818.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رولات وصبغ (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-04-18",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-04-24",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 1280.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "وقود السيارة وبانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-04-27",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 10006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد الرخام (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-04-29",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 5868.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "مقدمة سقوف الحمامات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-05-13",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 385.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "قطع صحيات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-05-13",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 150.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "لاصق صحيات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-05-19",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 180.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "لاصق صحيات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-05-19",
+"projectId": "p_saad",
+"category": "مواد بناء",
+"amount": 50.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "قطع صحيات (دفتر عبدالقادر)"
+},
+{
+"t": "projectCosts",
+"date": "2023-05-28",
+"projectId": "p_saad",
+"category": "معدات",
+"amount": 300.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "بانزين للمولد (دفتر عبدالقادر)"
+},
+{
+"t": "expenses",
+"date": "2022-06-01",
+"category": "أخرى",
+"amount": 3138.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "باقي ديون"
+},
+{
+"t": "expenses",
+"date": "2022-06-01",
+"category": "رواتب",
+"amount": 3124.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجر العامل والنقل + بشار سحب مقدم"
+},
+{
+"t": "expenses",
+"date": "2022-06-02",
+"category": "معدات وسيارات",
+"amount": 3000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "منشار"
+},
+{
+"t": "expenses",
+"date": "2022-06-02",
+"category": "رواتب",
+"amount": 170.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "رصيد هاتف للعامل"
+},
+{
+"t": "expenses",
+"date": "2022-06-03",
+"category": "مواصلات ووقود",
+"amount": 700.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور نقل العامل إلى سامسون"
+},
+{
+"t": "expenses",
+"date": "2022-06-03",
+"category": "ضيافة",
+"amount": 380.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "غداء النوتر"
+},
+{
+"t": "expenses",
+"date": "2022-06-03",
+"category": "مواصلات ووقود",
+"amount": 250.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "رسوم نقل"
+},
+{
+"t": "expenses",
+"date": "2022-06-05",
+"category": "أخرى",
+"amount": 37.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "استنساخ"
+},
+{
+"t": "expenses",
+"date": "2022-06-05",
+"category": "معدات وسيارات",
+"amount": 800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور نقل وفحص سيارة سامسون"
+},
+{
+"t": "expenses",
+"date": "2022-06-06",
+"category": "معدات وسيارات",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فحص اكسبيرتز سيارة سامسون"
+},
+{
+"t": "expenses",
+"date": "2022-06-06",
+"category": "معدات وسيارات",
+"amount": 1200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فحص اكسبيرتز سيارة أتاكوم"
+},
+{
+"t": "expenses",
+"date": "2022-06-07",
+"category": "أخرى",
+"amount": 55.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "كفوف عمل ونواعم"
+},
+{
+"t": "expenses",
+"date": "2022-06-09",
+"category": "محاسبة وضرائب",
+"amount": 560.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تحويل إلى شركة المدينة – محاسبة"
+},
+{
+"t": "expenses",
+"date": "2022-06-13",
+"category": "مواصلات ووقود",
+"amount": 600.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور نقل يومين"
+},
+{
+"t": "expenses",
+"date": "2022-06-13",
+"category": "أخرى",
+"amount": 100.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "مسامير – تونا ماركت"
+},
+{
+"t": "expenses",
+"date": "2022-06-13",
+"category": "صيانة",
+"amount": 50.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "زيت ماكينة"
+},
+{
+"t": "expenses",
+"date": "2022-06-13",
+"category": "رواتب",
+"amount": 73.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "مسواك بشار"
+},
+{
+"t": "expenses",
+"date": "2022-06-14",
+"category": "رواتب",
+"amount": 90.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "مسواك بشار"
+},
+{
+"t": "expenses",
+"date": "2022-06-14",
+"category": "رواتب",
+"amount": 45.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "لفة كفتة بشار"
+},
+{
+"t": "expenses",
+"date": "2022-06-14",
+"category": "مزارع",
+"amount": 175.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "شتلات بيت أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2022-06-14",
+"category": "مواصلات ووقود",
+"amount": 300.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور نقل"
+},
+{
+"t": "expenses",
+"date": "2022-06-17",
+"category": "مواصلات ووقود",
+"amount": 700.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "نقل العامل إلى سامسون"
+},
+{
+"t": "expenses",
+"date": "2022-06-17",
+"category": "مواصلات ووقود",
+"amount": 300.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور نقل"
+},
+{
+"t": "expenses",
+"date": "2022-06-17",
+"category": "رواتب",
+"amount": 2300.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تكملة راتب بشار للشهر السادس مقدماً"
+},
+{
+"t": "expenses",
+"date": "2022-06-19",
+"category": "صيانة",
+"amount": 800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "صيانة الكاميرات وشراء ليدات"
+},
+{
+"t": "expenses",
+"date": "2022-06-20",
+"category": "كهرباء وماء",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فاتورة هاتف أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2022-06-20",
+"category": "معدات وسيارات",
+"amount": 1500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – فحص اكسبيرتز"
+},
+{
+"t": "expenses",
+"date": "2022-06-20",
+"category": "معدات وسيارات",
+"amount": 1600.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – أجور نقل ووقود"
+},
+{
+"t": "expenses",
+"date": "2022-06-20",
+"category": "معدات وسيارات",
+"amount": 434.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – رسوم النوتر والتحويل"
+},
+{
+"t": "expenses",
+"date": "2022-06-20",
+"category": "معدات وسيارات",
+"amount": 160.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – لوحات"
+},
+{
+"t": "expenses",
+"date": "2022-06-22",
+"category": "معدات وسيارات",
+"amount": 3529.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – سيكورتا"
+},
+{
+"t": "expenses",
+"date": "2022-06-22",
+"category": "معدات وسيارات",
+"amount": 235.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – أرضيات"
+},
+{
+"t": "expenses",
+"date": "2022-06-23",
+"category": "معدات وسيارات",
+"amount": 2650.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – تبديل زيوت وفلاتر"
+},
+{
+"t": "expenses",
+"date": "2022-06-23",
+"category": "معدات وسيارات",
+"amount": 2240.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – صيانة الكلج"
+},
+{
+"t": "expenses",
+"date": "2022-06-23",
+"category": "معدات وسيارات",
+"amount": 1500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – صيانة الكهربائيات وهورنات"
+},
+{
+"t": "expenses",
+"date": "2022-06-24",
+"category": "معدات وسيارات",
+"amount": 133.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – منظفات"
+},
+{
+"t": "expenses",
+"date": "2022-06-25",
+"category": "معدات وسيارات",
+"amount": 3500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – فرش وتنظيف وتلميع"
+},
+{
+"t": "expenses",
+"date": "2022-06-22",
+"category": "أخرى",
+"amount": 430.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "شراء خشب"
+},
+{
+"t": "expenses",
+"date": "2022-06-22",
+"category": "أخرى",
+"amount": 185.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "براغي ومسامير"
+},
+{
+"t": "expenses",
+"date": "2022-06-23",
+"category": "مزارع",
+"amount": 700.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "صبغ الجوز وملحقاته – تونا ماركت"
+},
+{
+"t": "expenses",
+"date": "2022-06-24",
+"category": "كهرباء وماء",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "قنينة غاز البيت وبانزين"
+},
+{
+"t": "expenses",
+"date": "2022-06-28",
+"category": "رواتب",
+"amount": 110.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "رصيد هاتف للعامل"
+},
+{
+"t": "expenses",
+"date": "2022-06-28",
+"category": "أخرى",
+"amount": 200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بحيرة يلدز – ست سماور ومنقلة"
+},
+{
+"t": "expenses",
+"date": "2022-06-29",
+"category": "كهرباء وماء",
+"amount": 870.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "خشب بيت أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2022-06-29",
+"category": "معدات وسيارات",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – وقود"
+},
+{
+"t": "expenses",
+"date": "2022-06-30",
+"category": "رواتب",
+"amount": 6000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر وبشار — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2022-06-30",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 6000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر وبشار — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-06-30",
+"category": "رواتب",
+"amount": 400.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "دين على بشار"
+},
+{
+"t": "expenses",
+"date": "2022-07-01",
+"category": "مواصلات ووقود",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة – بافرا وسامسون"
+},
+{
+"t": "expenses",
+"date": "2022-07-04",
+"category": "مصاريف الأراضي",
+"amount": 120.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "رسوم شراء البقي"
+},
+{
+"t": "expenses",
+"date": "2022-07-05",
+"category": "مزارع",
+"amount": 105.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أدوات تنقيط – تونا ماركت"
+},
+{
+"t": "expenses",
+"date": "2022-07-05",
+"category": "مواصلات ووقود",
+"amount": 125.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بانزين"
+},
+{
+"t": "expenses",
+"date": "2022-07-07",
+"category": "ضيافة",
+"amount": 1127.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "عزيمة المختار وحزبه"
+},
+{
+"t": "expenses",
+"date": "2022-07-10",
+"category": "معدات وسيارات",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – وقود"
+},
+{
+"t": "expenses",
+"date": "2022-07-12",
+"category": "صيانة",
+"amount": 150.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "دهن مكينة الظهر"
+},
+{
+"t": "expenses",
+"date": "2022-07-13",
+"category": "صيانة",
+"amount": 650.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تصليح المولد ومكينة الظهر"
+},
+{
+"t": "expenses",
+"date": "2022-07-13",
+"category": "مواصلات ووقود",
+"amount": 800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-07-18",
+"category": "محاسبة وضرائب",
+"amount": 1788.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة وضرائب شركة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2022-07-18",
+"category": "مصاريف الأراضي",
+"amount": 4000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تنظيف طريق أرض 40 دونم – رحمي"
+},
+{
+"t": "expenses",
+"date": "2022-07-20",
+"category": "مزارع",
+"amount": 270.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أغراض تنقيط – تونا ماركت"
+},
+{
+"t": "expenses",
+"date": "2022-07-21",
+"category": "كهرباء وماء",
+"amount": 407.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فاتورة هاتف أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2022-07-21",
+"category": "مواصلات ووقود",
+"amount": 480.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بانزين"
+},
+{
+"t": "expenses",
+"date": "2022-07-21",
+"category": "صيانة",
+"amount": 36.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "زيت ماكينة"
+},
+{
+"t": "expenses",
+"date": "2022-07-21",
+"category": "معدات وسيارات",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – وقود"
+},
+{
+"t": "expenses",
+"date": "2022-07-22",
+"category": "كهرباء وماء",
+"amount": 611.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "ديون فاتورة كهرباء أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2022-07-22",
+"category": "مزارع",
+"amount": 750.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "سماد الجوز الثاني"
+},
+{
+"t": "expenses",
+"date": "2022-07-22",
+"category": "مواصلات ووقود",
+"amount": 1275.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-07-25",
+"category": "مزارع",
+"amount": 650.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هوزات ماء – تونا ماركت"
+},
+{
+"t": "expenses",
+"date": "2022-07-27",
+"category": "مزارع",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بانزين تنظيف أرض البندق"
+},
+{
+"t": "expenses",
+"date": "2022-07-28",
+"category": "معدات وسيارات",
+"amount": 1890.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – ضريبة السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-07-28",
+"category": "معدات وسيارات",
+"amount": 350.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – تصليح العجل"
+},
+{
+"t": "expenses",
+"date": "2022-07-29",
+"category": "مزارع",
+"amount": 350.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور عامل البندق"
+},
+{
+"t": "expenses",
+"date": "2022-07-29",
+"category": "صيانة",
+"amount": 220.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "زيت ماكينة وبانزين"
+},
+{
+"t": "expenses",
+"date": "2022-07-30",
+"category": "معدات وسيارات",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.4,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – وقود"
+},
+{
+"t": "expenses",
+"date": "2022-08-02",
+"category": "معدات وسيارات",
+"amount": 553.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – تحويل السيارة ورسوم اللوحات"
+},
+{
+"t": "expenses",
+"date": "2022-08-02",
+"category": "معدات وسيارات",
+"amount": 860.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – فرق سيكورتا"
+},
+{
+"t": "expenses",
+"date": "2022-08-03",
+"category": "محاسبة وضرائب",
+"amount": 1620.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وكالات لطيفة"
+},
+{
+"t": "expenses",
+"date": "2022-08-05",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-08-08",
+"category": "كهرباء وماء",
+"amount": 1800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فلوس دنك بيت أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2022-08-08",
+"category": "معدات وسيارات",
+"amount": 900.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – لحيم التانكي"
+},
+{
+"t": "expenses",
+"date": "2022-08-11",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة مع السعيد"
+},
+{
+"t": "expenses",
+"date": "2022-08-15",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-08-16",
+"category": "معدات وسيارات",
+"amount": 6200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – شراء الإطارات"
+},
+{
+"t": "expenses",
+"date": "2022-08-17",
+"category": "معدات وسيارات",
+"amount": 1500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – تغيير الإطارات"
+},
+{
+"t": "expenses",
+"date": "2022-08-18",
+"category": "رواتب",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – الشهر السابع — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2022-08-18",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – الشهر السابع — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-08-19",
+"category": "معدات وسيارات",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تركتر – وقود"
+},
+{
+"t": "expenses",
+"date": "2022-08-22",
+"category": "مواصلات ووقود",
+"amount": 122.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بانزين للماطور"
+},
+{
+"t": "expenses",
+"date": "2022-08-23",
+"category": "مواصلات ووقود",
+"amount": 1500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-08-26",
+"category": "معدات وسيارات",
+"amount": 3500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – تركيب القمارة"
+},
+{
+"t": "expenses",
+"date": "2022-08-26",
+"category": "معدات وسيارات",
+"amount": 600.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "هايلكس – تصليح"
+},
+{
+"t": "expenses",
+"date": "2022-08-26",
+"category": "معدات وسيارات",
+"amount": 2500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "عطل السيارة المستأجرة"
+},
+{
+"t": "expenses",
+"date": "2022-08-28",
+"category": "مزارع",
+"amount": 415.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بندق وجوز"
+},
+{
+"t": "expenses",
+"date": "2022-08-30",
+"category": "محاسبة وضرائب",
+"amount": 1455.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.9,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2022-09-02",
+"category": "رواتب",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – الشهر الثامن — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2022-09-02",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – الشهر الثامن — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-09-02",
+"category": "معدات وسيارات",
+"amount": 4000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "شراء الماطور (الدراجة)"
+},
+{
+"t": "expenses",
+"date": "2022-09-12",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-09-16",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-09-17",
+"category": "أخرى",
+"amount": 89.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بند ورق"
+},
+{
+"t": "expenses",
+"date": "2022-09-20",
+"category": "مواصلات ووقود",
+"amount": 1500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-09-22",
+"category": "معدات وسيارات",
+"amount": 1150.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "صيانة السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-09-26",
+"category": "محاسبة وضرائب",
+"amount": 780.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2022-09-27",
+"category": "محاسبة وضرائب",
+"amount": 6525.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "سيكورتا وضرائب شركة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2022-09-28",
+"category": "مواصلات ووقود",
+"amount": 500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-09-30",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-10-04",
+"category": "مواصلات ووقود",
+"amount": 1420.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-10-05",
+"category": "رواتب",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – الشهر التاسع — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2022-10-05",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – الشهر التاسع — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-10-11",
+"category": "مواصلات ووقود",
+"amount": 96.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بانزين الماطور (الدراجة النارية)"
+},
+{
+"t": "expenses",
+"date": "2022-10-12",
+"category": "ضيافة",
+"amount": 900.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "غداء الأوزيل – إدارة السحبة الأولى"
+},
+{
+"t": "expenses",
+"date": "2022-10-12",
+"category": "ضيافة",
+"amount": 270.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "غداء الأوزيل – إدارة السحبة الثانية"
+},
+{
+"t": "expenses",
+"date": "2022-10-12",
+"category": "محاسبة وضرائب",
+"amount": 790.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2022-10-15",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-10-17",
+"category": "كهرباء وماء",
+"amount": 434.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فاتورة كهرباء أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2022-10-20",
+"category": "معدات وسيارات",
+"amount": 3000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "صيانة بريك السيارة وتبديل المرآة الجانبية"
+},
+{
+"t": "expenses",
+"date": "2022-10-21",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-10-25",
+"category": "محاسبة وضرائب",
+"amount": 5409.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة وسيكورتا شركة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2022-10-25",
+"category": "مزارع",
+"amount": 4000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "سماد الجوز"
+},
+{
+"t": "expenses",
+"date": "2022-10-25",
+"category": "مزارع",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "نقل السماد"
+},
+{
+"t": "expenses",
+"date": "2022-10-27",
+"category": "مواصلات ووقود",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-10-28",
+"category": "مزارع",
+"amount": 800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.55,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "عمال الجوز"
+},
+{
+"t": "expenses",
+"date": "2022-11-01",
+"category": "رواتب",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – الشهر العاشر — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2022-11-01",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – الشهر العاشر — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-11-09",
+"category": "محاسبة وضرائب",
+"amount": 925.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2022-11-10",
+"category": "مزارع",
+"amount": 8003.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور المهندس الزراعي – العناية بالجوز"
+},
+{
+"t": "expenses",
+"date": "2022-11-14",
+"category": "صيانة",
+"amount": 8000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تصليح المواد مال الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-11-14",
+"category": "صيانة",
+"amount": 3000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تصليح المولد (الأمانة)"
+},
+{
+"t": "expenses",
+"date": "2022-11-14",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-11-15",
+"category": "صيانة",
+"amount": 785.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "بانزين ودهن المولد"
+},
+{
+"t": "expenses",
+"date": "2022-11-16",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-11-17",
+"category": "محاسبة وضرائب",
+"amount": 1170.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "عائدات غرفة تجارة شركة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2022-11-23",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-11-26",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-11-28",
+"category": "محاسبة وضرائب",
+"amount": 955.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2022-12-01",
+"category": "رواتب",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – شهر 11 — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2022-12-01",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – شهر 11 — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-12-06",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-12-10",
+"category": "معدات وسيارات",
+"amount": 200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "انتي فريز السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-12-13",
+"category": "أخرى",
+"amount": 6000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "دين مختار يني جام حتى الشهر الثاني"
+},
+{
+"t": "expenses",
+"date": "2022-12-14",
+"category": "محاسبة وضرائب",
+"amount": 4790.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2022-12-14",
+"category": "محاسبة وضرائب",
+"amount": 5603.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2022-12-14",
+"category": "أخرى",
+"amount": 30.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "كفوف عمال"
+},
+{
+"t": "expenses",
+"date": "2022-12-14",
+"category": "مواصلات ووقود",
+"amount": 1500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2022-12-23",
+"category": "رواتب",
+"amount": 1148.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – شهر 12 (سحب) — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2022-12-23",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 1148.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – شهر 12 (سحب) — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-12-28",
+"category": "محاسبة وضرائب",
+"amount": 9063.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "سيكورتا عمال وضرائب نهاية السنة والتصديق – لطيفة"
+},
+{
+"t": "expenses",
+"date": "2022-12-30",
+"category": "رواتب",
+"amount": 1909.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – شهر 12 (سحب) — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2022-12-30",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 1909.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.65,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – شهر 12 (سحب) — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-01-02",
+"category": "رواتب",
+"amount": 1943.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – باقي شهر 12 — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-01-02",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 1943.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – باقي شهر 12 — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-01-06",
+"category": "مواصلات ووقود",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-01-06",
+"category": "معدات وسيارات",
+"amount": 720.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "صيانة السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-01-10",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-01-13",
+"category": "مزارع",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تسديد الجوز"
+},
+{
+"t": "expenses",
+"date": "2023-01-17",
+"category": "مواصلات ووقود",
+"amount": 4225.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فندق أبو مجبل مع وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-01-18",
+"category": "كهرباء وماء",
+"amount": 700.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "رصيد أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2023-01-18",
+"category": "مواصلات ووقود",
+"amount": 1565.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-01-20",
+"category": "مواصلات ووقود",
+"amount": 1018.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فندق أبو مجبل"
+},
+{
+"t": "expenses",
+"date": "2023-01-26",
+"category": "محاسبة وضرائب",
+"amount": 3391.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2023-01-30",
+"category": "محاسبة وضرائب",
+"amount": 4466.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.78,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2023-02-02",
+"category": "رواتب",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – شهر 1 — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-02-02",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – شهر 1 — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-02-09",
+"category": "مواصلات ووقود",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-02-17",
+"category": "مواصلات ووقود",
+"amount": 1540.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-02-23",
+"category": "كهرباء وماء",
+"amount": 178.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فاتورة بيت أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2023-02-25",
+"category": "رواتب",
+"amount": 2952.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – شهر 2 (سحب) — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-02-25",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 2952.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – شهر 2 (سحب) — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-02-26",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-02-27",
+"category": "رواتب",
+"amount": 2050.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – تكملة شهر 2 — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-02-27",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 2050.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – تكملة شهر 2 — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-02-27",
+"category": "محاسبة وضرائب",
+"amount": 1651.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2023-02-27",
+"category": "محاسبة وضرائب",
+"amount": 1200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة المدينة"
+},
+{
+"t": "expenses",
+"date": "2023-03-07",
+"category": "محاسبة وضرائب",
+"amount": 1300.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "ضريبة وبدل إيجار لطيفة"
+},
+{
+"t": "expenses",
+"date": "2023-03-09",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-03-11",
+"category": "معدات وسيارات",
+"amount": 2160.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "ضريبة السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-03-14",
+"category": "معدات وسيارات",
+"amount": 90.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "منظفات السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-03-15",
+"category": "معدات وسيارات",
+"amount": 1387.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "معاينة السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-03-16",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-03-24",
+"category": "كهرباء وماء",
+"amount": 1297.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فاتورة بيت أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2023-03-27",
+"category": "محاسبة وضرائب",
+"amount": 1460.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2023-03-30",
+"category": "محاسبة وضرائب",
+"amount": 1200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة المدينة"
+},
+{
+"t": "expenses",
+"date": "2023-03-30",
+"category": "رواتب",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – الشهر الثالث — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-03-30",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 5000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – الشهر الثالث — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-04-02",
+"category": "صيانة",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تصليح المولد"
+},
+{
+"t": "expenses",
+"date": "2023-04-05",
+"category": "معدات وسيارات",
+"amount": 4000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "مقدمة أغراض السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-04-11",
+"category": "مزارع",
+"amount": 3750.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "خلايا النحل"
+},
+{
+"t": "expenses",
+"date": "2023-04-17",
+"category": "رواتب",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – سحب — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-04-17",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – سحب — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-04-20",
+"category": "معدات وسيارات",
+"amount": 3600.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أغراض للسيارة"
+},
+{
+"t": "expenses",
+"date": "2023-04-20",
+"category": "معدات وسيارات",
+"amount": 3000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور تصليح السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-04-24",
+"category": "كهرباء وماء",
+"amount": 1113.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فواتير بيت أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2023-04-24",
+"category": "أخرى",
+"amount": 30.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "كفوف عمال"
+},
+{
+"t": "expenses",
+"date": "2023-04-25",
+"category": "صيانة",
+"amount": 300.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "تصليح المولد"
+},
+{
+"t": "expenses",
+"date": "2023-04-25",
+"category": "محاسبة وضرائب",
+"amount": 1400.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "ضريبة إيجار شركة لطيفة"
+},
+{
+"t": "expenses",
+"date": "2023-04-28",
+"category": "محاسبة وضرائب",
+"amount": 1200.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2023-04-28",
+"category": "محاسبة وضرائب",
+"amount": 731.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "ضريبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2023-05-02",
+"category": "أخرى",
+"amount": 207.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "منظفات بيت مزيد"
+},
+{
+"t": "expenses",
+"date": "2023-05-02",
+"category": "رواتب",
+"amount": 4000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – الشهر الرابع — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-05-02",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 4000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – الشهر الرابع — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-05-04",
+"category": "معدات وسيارات",
+"amount": 1204.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "إعادة معاينة السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-05-04",
+"category": "معدات وسيارات",
+"amount": 665.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "إعادة صيانة الفرامل"
+},
+{
+"t": "expenses",
+"date": "2023-05-04",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-05-06",
+"category": "مزارع",
+"amount": 7500.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "شراء نحل – أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2023-05-07",
+"category": "مزارع",
+"amount": 389.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "شبكات عزل الخلايا"
+},
+{
+"t": "expenses",
+"date": "2023-05-09",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-05-16",
+"category": "معدات وسيارات",
+"amount": 1025.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فلاتر وزيت للسيارة"
+},
+{
+"t": "expenses",
+"date": "2023-05-17",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-05-20",
+"category": "مواصلات ووقود",
+"amount": 800.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-05-22",
+"category": "معدات وسيارات",
+"amount": 713.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "غرامة سيارة"
+},
+{
+"t": "expenses",
+"date": "2023-05-23",
+"category": "كهرباء وماء",
+"amount": 142.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "فاتورة بيت أبو عثمان"
+},
+{
+"t": "expenses",
+"date": "2023-05-27",
+"category": "مواصلات ووقود",
+"amount": 1000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة"
+},
+{
+"t": "expenses",
+"date": "2023-05-29",
+"category": "محاسبة وضرائب",
+"amount": 1497.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "محاسبة شركة المدينة"
+},
+{
+"t": "expenses",
+"date": "2023-05-29",
+"category": "رواتب",
+"amount": 3000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "راتب عبدالقادر – سحب — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-05-29",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 3000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 19.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "راتب عبدالقادر – سحب — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2023-06-01",
+"category": "مواصلات ووقود",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 21.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "وقود السيارة وبانزين للمولد"
+},
+{
+"t": "expenses",
+"date": "2023-06-02",
+"category": "رواتب",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 21.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "باقي راتب عبدالقادر – الشهر الخامس — راتبه كمدير للشركة"
+},
+{
+"t": "contractorTx",
+"date": "2023-06-02",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 2000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 21.0,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "باقي راتب عبدالقادر – الشهر الخامس — راتب مدير الشركة"
+},
+{
+"t": "expenses",
+"date": "2022-06-16",
+"category": "مصاريف الأراضي",
+"amount": 10000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 17.1,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"paidBy": "عبدالقادر",
+"notes": "أجور كبجة فتح الطريق لأرض 20 دونم وتصفير الأرض"
+},
+{
+"t": "projects",
+"id": "p_lic_sn",
+"name": "رخص البناء – شريف ونسرين",
+"customerId": "c_sharif",
+"contractValue": 50606,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"startDate": "2022-11-16",
+"status": "منتهي",
+"notes": "مشترك مع نسرين العوضي. دفعها عبدالقادر من حساب الليرة"
+},
+{
+"t": "receipts",
+"date": "2023-02-11",
+"ref": "p:p_lic_sn",
+"amount": 50000.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"method": "تحويل بنكي",
+"notes": "حوالة سداد حساب المهندسة عن شريف ونسرين"
+},
+{
+"t": "projectCosts",
+"date": "2022-11-16",
+"projectId": "p_lic_sn",
+"category": "تصاريح ورسوم",
+"amount": 600.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.6,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "رسوم إدارية وضريبة شريف ونسرين"
+},
+{
+"t": "projectCosts",
+"date": "2023-02-14",
+"projectId": "p_lic_sn",
+"category": "تصاريح ورسوم",
+"amount": 50006.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.82,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"supplier": "عبدالقادر",
+"notes": "تسديد رخص شريف ونسرين"
+},
+{
+"t": "contractorTx",
+"date": "2022-09-06",
+"contractorId": "k_abdulqader",
+"type": "paid",
+"amount": 12560.0,
+"cur": "TRY",
+"fx": {
+"KWD": 0.3075,
+"TRY": 18.3,
+"src": "سعر الصرف في دفتر عبدالقادر"
+},
+"notes": "إعادة فلوس عبدالقادر (مبالغ دفعها من جيبه)"
+},
+{
+"t": "contractors",
+"id": "k_abdulqader",
+"_update": {
+"notes": "المقاول المنفّذ لبيتي سعد وخديجة ومدير الشركة. أدخلت مصروفاته من دفتره بنداً بنداً: مصروفات البيتين، مصروفات الأراضي والمزارع، المصروفات العامة للشركة، وراتبه كمدير. استُبعدت: الصدقات والتبرعات والزكاة، وحوالات د. خلاف (تمر عبر الحساب)، وثمن الهايلكس (مسجّل في دفتر 2013–2022). ملاحظة: فاتورة ماء 16,000 ₺ «يوجد شك بهدرها»."
+}
+}
+]
+}
