@@ -205,8 +205,8 @@ function projStats(p) {
 
 /* ================= التنقل ================= */
 let tab = 'home', stack = [], filters = { lands: 'all', q: '', month: today().slice(0, 7) };
-const TAB_TITLES = { home: 'محاسبة الشركة', lands: 'الأراضي والمبيعات', projects: 'مشاريع البناء', partners: 'الشركاء', expenses: 'المصاريف العامة', more: 'المزيد' };
-function setTab(t) { tab = t; stack = []; render(); scrollTo(0, 0); }
+const TAB_TITLES = { home: 'محاسبة الشركة', lands: 'الأراضي والمبيعات', projects: 'مشاريع البناء', people: 'الحسابات', expenses: 'المصاريف العامة', more: 'المزيد' };
+function setTab(t) { if (t === 'partners') { filters.people = 'partners'; t = 'people'; } tab = t; stack = []; render(); scrollTo(0, 0); }
 function openDetail(type, id) { stack.push({ type, id }); history.pushState({ d: 1 }, ''); render(); scrollTo(0, 0); }
 function goBack() { history.back(); }
 const modalOpen = () => !$('#modal').classList.contains('hidden');
@@ -219,20 +219,22 @@ window.addEventListener('popstate', () => {
 function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
   $('#backBtn').classList.toggle('hidden', !stack.length);
+  document.body.classList.toggle('detail', !!stack.length);
   $('#curBtn').textContent = CUR[dc].s + ' ⇄';
   const d = stack[stack.length - 1];
   let html;
   if (d) {
-    html = ({ land: vLand, project: vProject, partner: vPartner, customer: vCustomer, customers: vCustomers, contractor: vContractor, contractors: vContractors })[d.type](d.id);
+    html = ({ land: vLand, project: vProject, partner: vPartner, customer: vCustomer, customers: vCustomers, contractor: vContractor, contractors: vContractors, break: vBreak })[d.type](d.id);
   } else {
     $('#title').textContent = TAB_TITLES[tab];
-    html = ({ home: vHome, lands: vLands, projects: vProjects, partners: vPartners, expenses: vExpenses, more: vMore })[tab]();
+    html = ({ home: vHome, lands: vLands, projects: vProjects, people: vPeople, expenses: vExpenses, more: vMore })[tab]();
   }
   $('#main').innerHTML = html;
 }
 const item = (onclick, t, s, right, badge = '') =>
   `<div class="item" onclick="${onclick}"><div class="grow"><div class="t">${t}</div>${s ? `<div class="s">${s}</div>` : ''}</div>${badge}${right ? `<div class="amt">${right}</div>` : ''}</div>`;
 const row = (a, b, c = '') => `<div class="row"><span>${a}</span><span class="${c}">${b}</span></div>`;
+const fab = (t, l) => `<button class="fab" onclick="openForm('${t}')"><b>+</b> ${l}</button>`;
 const empty = msg => `<div class="empty">${msg}</div>`;
 const edit = (t, id) => `openForm('${t}','${id}')`;
 
@@ -250,21 +252,21 @@ function vHome() {
   return `
   ${bkWarn && TABLES.some(t => db[t].length) ? `<div class="alert">⚠️ البيانات محفوظة على هذا الهاتف فقط. ${lastBk ? 'آخر نسخة احتياطية: ' + lastBk.slice(0, 10) : 'لم تقم بأي نسخة احتياطية بعد'} — <a href="#" onclick="exportXlsx();return false">صدّر ملف Excel الآن</a></div>` : ''}
   <div class="kpis">
-    <div class="kpi wide"><small>صافي الربح</small><b>${money(c.profit)}</b></div>
-    <div class="kpi"><small>رصيد الصندوق المتوقع</small><b class="${cls(c.cash)}">${money(c.cash)}</b></div>
-    <div class="kpi"><small>المتبقي على العملاء</small><b class="warn">${money(c.receivable)}</b></div>
-    <div class="kpi"><small>ربح الأراضي</small><b>${money(c.landProfit)}</b></div>
-    <div class="kpi"><small>ربح البناء</small><b>${money(c.projProfit)}</b></div>
-    <div class="kpi"><small>المصاريف العامة</small><b class="neg">${money(c.exp)}</b></div>
-    <div class="kpi"><small>أراضي غير مباعة (بالتكلفة)</small><b>${money(c.stock)}</b></div>
+    ${kpi('profit', 'صافي الربح', c.profit, '', 'wide')}
+    ${kpi('cash', 'رصيد الصندوق المتوقع', c.cash, cls(c.cash))}
+    ${kpi('receivable', 'المتبقي على العملاء', c.receivable, 'warn')}
+    ${kpi('landProfit', 'ربح الأراضي', c.landProfit, cls(c.landProfit))}
+    ${kpi('projProfit', 'ربح البناء', c.projProfit, cls(c.projProfit))}
+    ${kpi('exp', 'المصاريف العامة', c.exp, 'neg')}
+    ${kpi('stock', 'أراضٍ غير مباعة (بالتكلفة)', c.stock)}
   </div>
-  <div class="btns">
-    <button class="btn" onclick="openForm('receipts')">+ قبض دفعة</button>
-    <button class="btn" onclick="openForm('sales')">+ بيع أرض</button>
-    <button class="btn sec" onclick="openForm('projectCosts')">+ تكلفة مشروع</button>
-    <button class="btn sec" onclick="openForm('expenses')">+ مصروف</button>
+  <div class="sec-title">إضافة سريعة</div>
+  <div class="quick">
+    <button onclick="openForm('receipts')"><span>💵</span>قبض دفعة</button>
+    <button onclick="openForm('sales')"><span>🏷️</span>بيع أرض</button>
+    <button onclick="openForm('projectCosts')"><span>🧱</span>تكلفة مشروع</button>
+    <button onclick="openForm('expenses')"><span>🧾</span>مصروف</button>
   </div>
-  <div class="btns"><button class="btn sec" onclick="openDetail('customers')">👥 صفحات العملاء (${db.customers.length})</button><button class="btn sec" onclick="openDetail('contractors')">👷 صفحات المقاولين (${db.contractors.length})</button></div>
   <div class="sec-title">آخر الحركات</div>
   ${recent.length ? recent.map(r => item(r.e, esc(r.t), r.d, `<span class="${cls(r.a)}">${fmt(r.a)}</span>`)).join('') : empty('لا توجد حركات بعد.<br>ابدأ بإضافة الأراضي والشركاء، أو استورد ملفات Excel من قسم "المزيد".')}`;
 }
@@ -286,7 +288,7 @@ function vLands() {
       s ? 'العميل: ' + esc(custName(s.customerId)) + (rem > 0 ? ` · <span class="warn">متبقي ${fmt(rem)}</span>` : ' · مسددة') : (l.area ? l.area + ' م²' : ''),
       s ? fmt(mv(s, 'price')) : fmt(mv(l, 'price')), s ? '<span class="badge sold">مباعة</span>' : '<span class="badge">متاحة</span>');
   }).join('') : empty('لا توجد أراضٍ')}
-  <button class="fab" onclick="openForm('lands')">+</button>`;
+  ${fab('lands', 'أرض')}`;
 }
 
 function vLand(id) {
@@ -322,7 +324,7 @@ function vProjects() {
     return item(`openDetail('project','${p.id}')`, esc(p.name),
       esc(custName(p.customerId)) + ` · تكاليف ${fmt(mv(st, 'cost'))} · <span class="warn">متبقي ${fmt(st.remaining)}</span><div class="bar-fill"><i style="width:${st.pct}%"></i></div>`,
       fmt(mv(p, 'contractValue')), `<span class="badge ${p.status === 'منتهي' ? '' : 'amb'}">${esc(p.status || 'جاري')}</span>`);
-  }).join('') : empty('لا توجد مشاريع بناء بعد')) + `<button class="fab" onclick="openForm('projects')">+</button>`;
+  }).join('') : empty('لا توجد مشاريع بناء بعد')) + fab('projects', 'مشروع');
 }
 
 function vProject(id) {
@@ -353,16 +355,16 @@ function vPartners() {
   const c = calc();
   const tot = sum(db.partners, 'share');
   return `${db.partners.length && Math.abs(tot - 100) > 0.01 ? `<div class="alert">⚠️ مجموع نسب الشركاء = ${tot}% (يجب أن يكون 100%)</div>` : ''}
-  <div class="kpis"><div class="kpi wide"><small>صافي ربح الشركة للتوزيع</small><b>${money(c.profit)}</b></div>
-  <div class="kpi"><small>إجمالي رأس المال</small><b>${money(c.capital)}</b></div>
-  <div class="kpi"><small>إجمالي المسحوبات</small><b class="neg">${money(c.withdrawals)}</b></div></div>
+  <div class="kpis">${kpi('profit', 'صافي ربح الشركة للتوزيع', c.profit, '', 'wide')}
+  ${kpi('capital', 'إجمالي رأس المال', c.capital)}
+  ${kpi('withdrawals', 'إجمالي المسحوبات', c.withdrawals, 'neg')}</div>
   ${db.partners.length ? db.partners.map(p => {
     const st = partnerStats(p, c);
     return item(`openDetail('partner','${p.id}')`, esc(p.name) + ` <span class="badge">${num(p.share)}%</span>`,
       `حصة الربح ${fmt(st.profitShare)} · مسحوبات ${fmt(st.withdrawals)}`, `<span class="${cls(st.balance)}">${fmt(st.balance)}</span>`);
   }).join('') + '<div class="s" style="color:var(--mut);font-size:12px;padding:4px">الرقم على اليسار = رصيد الشريك (رأس المال + حصة الربح − المسحوبات)</div>' : empty('أضف الشركاء ونسب ملكيتهم')}
   <div class="btns"><button class="btn sec" onclick="openForm('partnerTx')">+ حركة شريك (إيداع / سحب)</button></div>
-  <button class="fab" onclick="openForm('partners')">+</button>`;
+  ${fab('partners', 'شريك')}`;
 }
 
 function vPartner(id) {
@@ -384,10 +386,11 @@ function vExpenses() {
   const list = db.expenses.filter(e => !m || (e.date || '').startsWith(m)).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   const byCat = {}; list.forEach(e => byCat[e.category] = (byCat[e.category] || 0) + mv(e, 'amount'));
   return `<div class="bar"><input type="month" value="${m}" onchange="filters.month=this.value;render()"><button class="btn sec sm" onclick="filters.month='';render()">الكل</button></div>
-  <div class="kpis"><div class="kpi wide"><small>إجمالي المصاريف ${m ? 'لشهر ' + m : '(كل الفترات)'}</small><b>${money(sumM(list, 'amount'))}</b></div></div>
+  <div class="kpis"><div class="kpi wide static"><small>إجمالي المصاريف ${m ? 'لشهر ' + m : '(كل الفترات)'}</small><b>${money(sumM(list, 'amount'))}</b></div></div>
+  <div class="btns"><button class="btn sec" onclick="openDetail('break','exp')">📋 كشف كل المصاريف حسب البند</button></div>
   ${Object.keys(byCat).length ? `<div class="card"><h3>حسب البند</h3>${Object.entries(byCat).sort((a, b) => b[1] - a[1]).map(([k, v]) => row(esc(k), money(v))).join('')}</div>` : ''}
   ${list.map(e => item(edit('expenses', e.id), esc(e.category), e.date + (e.notes ? ' · ' + esc(e.notes) : ''), `<span class="neg">${fmt(mv(e, 'amount'))}</span>${origNote(e, 'amount')}`)).join('') || empty('لا توجد مصاريف في هذه الفترة')}
-  <button class="fab" onclick="openForm('expenses')">+</button>`;
+  ${fab('expenses', 'مصروف')}`;
 }
 
 function custBalance(cid) {
@@ -404,9 +407,9 @@ function vCustomers() {
     const list = db.customers.filter(c => (c.kind || '') === k || (!k && c.kind && !CUST_KINDS.includes(c.kind)));
     if (!list.length) return '';
     return `<div class="sec-title">${k ? (k === 'صاحب بيت' ? 'أصحاب البيوت' : k === 'صاحب أرض' ? 'أصحاب الأراضي' : k === 'مشتري أرض' ? 'مشترو الأراضي' : 'أخرى') : 'بدون تصنيف'} (${list.length})</div>` +
-      list.map(c => { const b = custBalance(c.id); return item(`openDetail('customer','${c.id}')`, esc(c.name), esc(c.phone || '') + (b.projs.length || b.sales.length ? ` · ${b.projs.length + b.sales.length} عمل` : ''), b.rem ? `<span class="warn">${fmt(b.rem)}</span>` : ''); }).join('');
+      list.map(c => { const b = custBalance(c.id); return item(`openDetail('customer','${c.id}')`, esc(c.name), [esc(c.phone || ''), b.projs.length || b.sales.length ? `${b.projs.length + b.sales.length} عمل` : ''].filter(Boolean).join(' · '), b.rem ? `<span class="warn">${fmt(b.rem)}</span>` : ''); }).join('');
   }).join('');
-  return (html || empty('لا يوجد عملاء')) + `<button class="fab" onclick="openForm('customers')">+</button>`;
+  return (html || empty('لا يوجد عملاء')) + fab('customers', 'عميل');
 }
 function vCustomer(id) {
   const c = byId('customers', id); if (!c) { setTimeout(goBack, 0); return ''; }
@@ -444,7 +447,7 @@ function ctxStats(k) {
 function vContractors() {
   $('#title').textContent = 'المقاولون';
   return (db.contractors.map(k => { const s = ctxStats(k); return item(`openDetail('contractor','${k.id}')`, esc(k.name), `مُسلّم له ${fmt(s.received)} · دُفع له ${fmt(s.paid)}`, s.due ? `<span class="warn">${fmt(s.due)}</span>` : ''); }).join('') || empty('لا يوجد مقاولون'))
-    + `<button class="fab" onclick="openForm('contractors')">+</button>`;
+    + fab('contractors', 'مقاول');
 }
 function vContractor(id) {
   const k = byId('contractors', id); if (!k) { setTimeout(goBack, 0); return ''; }
@@ -562,10 +565,72 @@ async function importSeed(v = SEED_V) {
   alert(added ? `تمت إضافة ${added} قيد ✅${fetched ? `\nجُلب سعر الصرف التاريخي لـ ${fetched} قيد` : ''}\n\nالبنود المعلّمة «يحتاج تأكيد» راجعها من صفحة صاحبها.` : 'كل بيانات الكشوفات موجودة مسبقاً.');
 }
 
+
+/* ================= كشف تفاصيل الأرقام ================= */
+const kpi = (key, label, val, cl = '', wide = '') => `<button class="kpi ${wide}" onclick="openDetail('break','${key}')"><small>${label}</small><b class="${cl}">${money(val)}</b><i class="go">تفاصيل ‹</i></button>`;
+const BREAK = {
+  profit: { t: 'صافي الربح', f: [['landProfit', 1], ['projProfit', 1], ['exp', -1]] },
+  cash: { t: 'رصيد الصندوق المتوقع', f: [['capital', 1], ['received', 1], ['landPurchases', -1], ['projCost', -1], ['exp', -1], ['withdrawals', -1]] },
+  receivable: { t: 'المتبقي على العملاء', f: [['salesRev', 1], ['projRev', 1], ['received', -1]] },
+  landProfit: { t: 'ربح الأراضي', f: [['salesRev', 1], ['soldLandCost', -1]] },
+  projProfit: { t: 'ربح البناء', f: [['projRev', 1], ['projCost', -1]] },
+  stock: { t: 'أراضٍ غير مباعة (بالتكلفة)', f: [['landPurchases', 1], ['soldLandCost', -1]] },
+  exp: { t: 'المصاريف العامة' }, salesRev: { t: 'مبيعات الأراضي' }, soldLandCost: { t: 'تكلفة القطع المباعة' },
+  projRev: { t: 'قيم عقود البناء' }, projCost: { t: 'تكاليف البناء' }, received: { t: 'المقبوضات من العملاء' },
+  landPurchases: { t: 'تكلفة شراء كل الأراضي' }, capital: { t: 'رأس المال المدفوع' }, withdrawals: { t: 'مسحوبات الشركاء' },
+};
+const brow = (on, t, s, v, cl = '') => `<div class="item" onclick="${on}"><div class="grow"><div class="t">${t}</div>${s ? `<div class="s">${s}</div>` : ''}</div><div class="amt ${cl}">${fmt(v)}</div></div>`;
+function bgroups(list, keyFn, lineFn, cl) {
+  const g = {}; list.forEach(r => (g[keyFn(r)] = g[keyFn(r)] || []).push(r));
+  return Object.entries(g).map(([k, rs]) => [k, rs, rs.reduce((a, r) => a + lineFn(r).v, 0)]).sort((a, b) => Math.abs(b[2]) - Math.abs(a[2])).map(([k, rs, tot]) =>
+    `<div class="card grp"><details><summary><b>${esc(k)}</b><span class="cnt">${rs.length}</span><span class="amt ${cl}">${fmt(tot)}</span></summary>
+    ${rs.slice().sort((a, b) => (a.date || '').localeCompare(b.date || '')).map(r => { const l = lineFn(r); return brow(l.on, l.t, l.s, l.v, cl); }).join('')}</details></div>`).join('');
+}
+function breakList(key) {
+  const recLine = (t, k = 'amount') => r => ({ on: edit(t, r.id), t: esc(r.notes || r.category || refLabel(r.ref || '') || ''), s: (r.date || '—') + (r.category && r.notes ? ' · ' + esc(r.category) : ''), v: mv(r, k) });
+  switch (key) {
+    case 'exp': return bgroups(db.expenses, r => r.category || 'أخرى', recLine('expenses'), 'neg');
+    case 'projCost': return bgroups(db.projectCosts, r => byId('projects', r.projectId)?.name || 'بدون مشروع', recLine('projectCosts'), 'neg');
+    case 'received': return bgroups(db.receipts, r => refLabel(r.ref) || 'غير مرتبط', recLine('receipts'), 'pos');
+    case 'capital': case 'withdrawals': return bgroups(db.partnerTx.filter(t => t.type === (key === 'capital' ? 'capital' : 'withdrawal')), r => byId('partners', r.partnerId)?.name || '—', recLine('partnerTx'), key === 'capital' ? 'pos' : 'neg');
+    case 'salesRev': return db.sales.map(s => brow(`openDetail('land','${s.landId}')`, esc(landLabel(byId('lands', s.landId))), esc(custName(s.customerId)) + ' · ' + (s.date || ''), mv(s, 'price'), 'pos')).join('');
+    case 'soldLandCost': return db.sales.map(s => brow(`openDetail('land','${s.landId}')`, esc(landLabel(byId('lands', s.landId))), 'مباعة لـ ' + esc(custName(s.customerId)), mv(byId('lands', s.landId), 'cost'), 'neg')).join('');
+    case 'landPurchases': return db.lands.map(l => brow(`openDetail('land','${l.id}')`, esc(landLabel(l)), saleOfLand(l.id) ? 'مباعة' : 'غير مباعة', mv(l, 'cost'))).join('');
+    case 'stock': return db.lands.filter(l => !saleOfLand(l.id)).map(l => brow(`openDetail('land','${l.id}')`, esc(landLabel(l)), esc(l.location || '') + (l.area ? ' · ' + l.area + ' م²' : ''), mv(l, 'cost'))).join('');
+    case 'projRev': return db.projects.map(p => brow(`openDetail('project','${p.id}')`, esc(p.name), esc(custName(p.customerId)), mv(p, 'contractValue'))).join('');
+    case 'landProfit': return db.sales.map(s => { const l = byId('lands', s.landId), v = mv(s, 'price') - mv(l, 'cost'); return [v, brow(`openDetail('land','${s.landId}')`, esc(landLabel(l)), `بيع ${fmt(mv(s, 'price'))} − تكلفة ${fmt(mv(l, 'cost'))}`, v, cls(v))]; }).sort((a, b) => b[0] - a[0]).map(x => x[1]).join('');
+    case 'projProfit': return db.projects.map(p => { const st = projStats(p), v = mv(p, 'contractValue') - st.cost; return [v, brow(`openDetail('project','${p.id}')`, esc(p.name), `عقد ${fmt(mv(p, 'contractValue'))} − تكاليف ${fmt(st.cost)}`, v, cls(v))]; }).sort((a, b) => b[0] - a[0]).map(x => x[1]).join('');
+    case 'receivable': return db.customers.map(c => [c, custBalance(c.id)]).filter(([, b]) => Math.abs(b.rem) > 0.005).sort((a, b) => b[1].rem - a[1].rem)
+      .map(([c, b]) => brow(`openDetail('customer','${c.id}')`, esc(c.name), `عقود ${fmt(b.total)} − مدفوع ${fmt(b.paid)}`, b.rem, b.rem > 0 ? 'warn' : 'pos')).join('');
+  }
+  return '';
+}
+function vBreak(key) {
+  const B = BREAK[key]; if (!B) { setTimeout(goBack, 0); return ''; }
+  $('#title').textContent = B.t;
+  const c = calc();
+  const formula = B.f ? `<div class="card formula"><h3>كيف حُسب الرقم</h3>${B.f.map(([k, s]) => `<button class="frow" onclick="openDetail('break','${k}')"><span class="op ${s > 0 ? 'pos' : 'neg'}">${s > 0 ? '+' : '−'}</span><span class="grow">${BREAK[k].t}</span><span class="amt">${fmt(c[k])}</span><i class="go">‹</i></button>`).join('')}
+    <div class="frow total"><span class="op">=</span><span class="grow">${B.t}</span><span class="amt ${cls(c[key])}">${money(c[key])}</span></div></div>` : '';
+  const list = breakList(key);
+  const titles = { profit: '', cash: '', exp: 'حسب البند', projCost: 'حسب المشروع', received: 'حسب العمل', capital: 'حسب الشريك', withdrawals: 'حسب الشريك', receivable: 'حسب العميل', landProfit: 'حسب القطعة', projProfit: 'حسب المشروع', stock: 'القطع غير المباعة', salesRev: 'القطع المباعة', soldLandCost: 'القطع المباعة', landPurchases: 'كل القطع', projRev: 'المشاريع' };
+  return `<div class="hero"><small>${B.t}</small><b class="${cls(c[key])}">${money(c[key])}</b><span>اضغط أي بند لرؤية تفاصيله</span></div>${formula}
+    ${list ? `<div class="sec-title">${titles[key] || 'التفاصيل'}</div>${list}` : ''}`;
+}
+
+/* ================= الحسابات: العملاء / المقاولون / الشركاء ================= */
+function vPeople() {
+  const seg = filters.people || 'customers';
+  const chip = (k, l, n) => `<button class="seg-b ${seg === k ? 'on' : ''}" onclick="filters.people='${k}';render()">${l} <span>${n}</span></button>`;
+  const body = ({ customers: vCustomers, contractors: vContractors, partners: vPartners })[seg]();
+  $('#title').textContent = 'الحسابات';
+  return `<div class="seg">${chip('customers', '👥 العملاء', db.customers.length)}${chip('contractors', '👷 المقاولون', db.contractors.length)}${chip('partners', '🤝 الشركاء', db.partners.length)}</div>${body}`;
+}
+const goPeople = seg => { filters.people = seg; setTab('people'); };
+
 function vMore() {
   const counts = TABLES.map(t => `${S[t].sheet}: ${db[t].length}`).join(' · ');
   const fx = db.meta.fx;
-  return `<div class="btns"><button class="btn sec" onclick="openDetail('customers')">👥 العملاء (${db.customers.length})</button><button class="btn sec" onclick="openDetail('contractors')">👷 المقاولون (${db.contractors.length})</button></div>
+  return `
   ${SEEDS.map(x => `<div class="card"><h3>📥 ${x.t}</h3><p class="s" style="color:var(--mut);font-size:13px;margin:0">${x.d} يُضاف مرة واحدة ولا يمسّ بياناتك الحالية.</p>
     <div class="btns"><button class="btn" onclick="importSeed('${x.v}')">${(db.meta.seeds || []).includes(x.v) ? '✅ تمت إضافتها — إعادة الفحص' : '⬇️ إضافة ' + x.t}</button></div></div>`).join('')}
   <div class="card"><h3>💱 العملات وأسعار الصرف</h3>

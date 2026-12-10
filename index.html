@@ -14,16 +14,16 @@
 </head>
 <body>
 <header id="top">
-  <button id="backBtn" class="icon-btn hidden" onclick="goBack()">→</button>
+  <button id="backBtn" class="back-btn hidden" onclick="goBack()">→ <span>رجوع</span></button>
   <h1 id="title">محاسبة الشركة</h1>
-  <button id="curBtn" class="icon-btn" style="width:auto;padding:0 10px;font-size:15px" onclick="setDc(CURS[(CURS.indexOf(dc)+1)%3])"></button>
+  <button id="curBtn" class="cur-btn" onclick="setDc(CURS[(CURS.indexOf(dc)+1)%3])"></button>
 </header>
 <main id="main"></main>
 <nav id="tabs">
   <button data-tab="home" onclick="setTab('home')"><span>🏠</span>الرئيسية</button>
   <button data-tab="lands" onclick="setTab('lands')"><span>🗺️</span>الأراضي</button>
   <button data-tab="projects" onclick="setTab('projects')"><span>🏗️</span>البناء</button>
-  <button data-tab="partners" onclick="setTab('partners')"><span>🤝</span>الشركاء</button>
+  <button data-tab="people" onclick="setTab('people')"><span>👥</span>الحسابات</button>
   <button data-tab="expenses" onclick="setTab('expenses')"><span>🧾</span>المصاريف</button>
   <button data-tab="more" onclick="setTab('more')"><span>☰</span>المزيد</button>
 </nav>
